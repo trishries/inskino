@@ -1,18 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T13:57:13-05:00",
+  "lastUpdated": "2026-11-29T17:05:52-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EC: Rapt",
-          "showtimes": [
-            "2026-11-29T16:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5845?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "SELF-PORTRAITS",
           "showtimes": [
@@ -306,27 +299,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "ONCE UPON A TIME IN THE WEST",
-          "showtimes": [
-            "2026-11-29T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31430"
-        },
-        {
-          "title": "THE MANCHURIAN CANDIDATE",
-          "showtimes": [
-            "2026-11-29T13:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31435"
-        },
-        {
-          "title": "THE PIANO",
-          "showtimes": [
-            "2026-11-29T16:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31431"
-        },
-        {
           "title": "MOONLIGHT SUPERMAN",
           "showtimes": [
             "2026-11-29T17:50:00-05:00"
@@ -334,25 +306,11 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31437"
         },
         {
-          "title": "THE SACRIFICE",
-          "showtimes": [
-            "2026-11-29T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31432"
-        },
-        {
           "title": "SKYFLY SUPERMAN",
           "showtimes": [
             "2026-11-29T19:45:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31438"
-        },
-        {
-          "title": "SALÒ, OR THE 120 DAYS OF SODOM",
-          "showtimes": [
-            "2026-11-29T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31433"
         },
         {
           "title": "SANS SOLEIL",
@@ -406,7 +364,6 @@
         {
           "title": "DIGGER",
           "showtimes": [
-            "2026-11-29T12:15:00-05:00",
             "2026-11-29T16:55:00-05:00",
             "2026-11-30T12:15:00-05:00",
             "2026-11-30T16:55:00-05:00"
@@ -416,7 +373,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-11-29T13:00:00-05:00",
             "2026-11-29T16:00:00-05:00",
             "2026-11-29T19:15:00-05:00",
             "2026-11-30T13:00:00-05:00",
@@ -427,7 +383,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-11-29T12:10:00-05:00",
             "2026-11-29T14:55:00-05:00",
             "2026-11-29T19:30:00-05:00",
             "2026-11-30T12:10:00-05:00",
@@ -439,7 +394,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-11-29T12:00:00-05:00",
             "2026-11-29T14:15:00-05:00",
             "2026-11-29T15:30:00-05:00",
             "2026-11-29T17:45:00-05:00",
@@ -462,7 +416,6 @@
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
-            "2026-11-29T15:45:00-05:00",
             "2026-11-29T19:00:00-05:00",
             "2026-11-29T22:15:00-05:00",
             "2026-11-30T12:00:00-05:00",
@@ -470,7 +423,7 @@
             "2026-11-30T19:00:00-05:00",
             "2026-11-30T22:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3230/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3231/seats"
         }
       ]
     },
