@@ -1,40 +1,11 @@
 {
-  "lastUpdated": "2026-11-28T17:05:03-05:00",
+  "lastUpdated": "2026-11-28T19:12:46-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EC: Jennings / Kirsanoff",
-          "showtimes": [
-            "2026-11-28T17:15:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5843?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "PORTRAITS OF THE ARTIST",
-          "showtimes": [
-            "2026-11-28T18:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5883?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "EC: The General",
-          "showtimes": [
-            "2026-11-28T19:00:00-05:00",
-            "2026-11-29T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5844?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "FILM NO. 5 (SMILE)",
-          "showtimes": [
-            "2026-11-28T20:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5884?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "EC: Rapt",
           "showtimes": [
@@ -48,6 +19,13 @@
             "2026-11-29T17:30:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5885?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "EC: The General",
+          "showtimes": [
+            "2026-11-29T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5846?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         },
         {
           "title": "DYNAMIC PORTRAITS",
@@ -424,13 +402,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "BASIC INSTINCT",
-          "showtimes": [
-            "2026-11-28T15:30:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-11-28"
-        },
-        {
           "title": "DIGGER",
           "showtimes": [
             "2026-11-28T16:40:00-05:00",
@@ -453,7 +424,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-11-28T14:45:00-05:00",
             "2026-11-28T19:15:00-05:00",
             "2026-11-29T12:10:00-05:00",
             "2026-11-29T14:55:00-05:00",
@@ -471,7 +441,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-11-28T14:15:00-05:00",
             "2026-11-28T16:00:00-05:00",
             "2026-11-28T17:45:00-05:00",
             "2026-11-28T19:30:00-05:00",
