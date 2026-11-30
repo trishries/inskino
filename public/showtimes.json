@@ -1,32 +1,11 @@
 {
-  "lastUpdated": "2026-11-29T17:05:52-05:00",
+  "lastUpdated": "2026-11-29T20:05:38-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "SELF-PORTRAITS",
-          "showtimes": [
-            "2026-11-29T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5885?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "EC: The General",
-          "showtimes": [
-            "2026-11-29T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5846?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "DYNAMIC PORTRAITS",
-          "showtimes": [
-            "2026-11-29T19:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5886?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "CINÉMATON PGM 2",
           "showtimes": [
@@ -299,13 +278,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "MOONLIGHT SUPERMAN",
-          "showtimes": [
-            "2026-11-29T17:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31437"
-        },
-        {
           "title": "SKYFLY SUPERMAN",
           "showtimes": [
             "2026-11-29T19:45:00-05:00"
@@ -383,7 +355,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-11-29T14:55:00-05:00",
             "2026-11-29T19:30:00-05:00",
             "2026-11-30T12:10:00-05:00",
             "2026-11-30T14:55:00-05:00",
@@ -394,7 +365,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-11-29T14:15:00-05:00",
             "2026-11-29T15:30:00-05:00",
             "2026-11-29T17:45:00-05:00",
             "2026-11-29T19:00:00-05:00",
@@ -416,14 +386,13 @@
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
-            "2026-11-29T19:00:00-05:00",
             "2026-11-29T22:15:00-05:00",
             "2026-11-30T12:00:00-05:00",
             "2026-11-30T15:30:00-05:00",
             "2026-11-30T19:00:00-05:00",
             "2026-11-30T22:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3231/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3232/seats"
         }
       ]
     },
