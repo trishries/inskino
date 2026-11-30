@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-29T22:54:00-05:00",
+  "lastUpdated": "2026-11-30T11:48:59-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -19,6 +19,20 @@
             "2026-11-30T20:45:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5888?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "PRESENCES",
+          "showtimes": [
+            "2026-12-01T18:45:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5890?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "EAT + BLOW JOB",
+          "showtimes": [
+            "2026-12-01T20:30:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5891?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         }
       ]
     },
@@ -30,123 +44,73 @@
         {
           "title": "14TH",
           "showtimes": [
-            "2026-11-29T11:05:00-05:00",
-            "2026-11-29T13:55:00-05:00",
             "2026-11-30T11:05:00-05:00",
-            "2026-11-30T13:55:00-05:00"
+            "2026-11-30T13:55:00-05:00",
+            "2026-12-01T10:35:00-05:00",
+            "2026-12-01T19:00:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590949~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590970~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "14TH (OPEN CAPTIONING)",
           "showtimes": [
-            "2026-11-29T19:00:00-05:00",
-            "2026-11-30T19:00:00-05:00"
+            "2026-11-30T19:00:00-05:00",
+            "2026-12-01T13:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591049~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591047~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "BEN'IMANA",
           "showtimes": [
-            "2026-11-29T10:45:00-05:00",
-            "2026-11-30T10:45:00-05:00"
+            "2026-11-30T10:45:00-05:00",
+            "2026-12-01T10:45:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590318~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590319~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE DEVILS",
           "showtimes": [
-            "2026-11-29T11:00:00-05:00",
-            "2026-11-29T15:50:00-05:00",
-            "2026-11-29T21:05:00-05:00",
             "2026-11-30T15:35:00-05:00",
-            "2026-11-30T21:05:00-05:00"
+            "2026-11-30T21:05:00-05:00",
+            "2026-12-01T15:50:00-05:00",
+            "2026-12-01T21:25:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590950~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590977~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HISTORY OF CONCRETE",
           "showtimes": [
-            "2026-11-29T13:20:00-05:00",
-            "2026-11-29T18:35:00-05:00",
-            "2026-11-29T21:35:00-05:00",
             "2026-11-30T13:20:00-05:00",
             "2026-11-30T19:25:00-05:00",
-            "2026-11-30T21:35:00-05:00"
+            "2026-11-30T21:35:00-05:00",
+            "2026-12-01T13:20:00-05:00",
+            "2026-12-01T18:35:00-05:00",
+            "2026-12-01T21:50:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590953~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590973~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HOST",
           "showtimes": [
-            "2026-11-29T16:20:00-05:00",
-            "2026-11-29T21:30:00-05:00",
             "2026-11-30T16:20:00-05:00",
-            "2026-11-30T21:30:00-05:00"
+            "2026-11-30T21:30:00-05:00",
+            "2026-12-01T16:20:00-05:00",
+            "2026-12-01T21:30:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590959~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590979~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "JOSEPHINE",
           "showtimes": [
-            "2026-11-29T13:10:00-05:00",
-            "2026-11-29T16:00:00-05:00",
-            "2026-11-29T18:50:00-05:00",
-            "2026-11-29T21:40:00-05:00",
             "2026-11-30T13:10:00-05:00",
             "2026-11-30T15:50:00-05:00",
-            "2026-11-30T21:40:00-05:00"
+            "2026-11-30T21:40:00-05:00",
+            "2026-12-01T13:25:00-05:00",
+            "2026-12-01T16:00:00-05:00",
+            "2026-12-01T19:15:00-05:00",
+            "2026-12-01T21:40:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590954~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "MOUSE (OPEN CAPTIONING)",
-          "showtimes": [
-            "2026-11-29T16:50:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590963~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "NAZA",
-          "showtimes": [
-            "2026-11-29T10:40:00-05:00",
-            "2026-11-29T14:50:00-05:00",
-            "2026-11-29T19:30:00-05:00",
-            "2026-11-30T10:40:00-05:00",
-            "2026-11-30T14:50:00-05:00",
-            "2026-11-30T19:40:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590952~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "POSSIBLE LOVE",
-          "showtimes": [
-            "2026-11-29T10:50:00-05:00",
-            "2026-11-30T10:50:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590951~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "RATE IT X",
-          "showtimes": [
-            "2026-11-29T12:35:00-05:00",
-            "2026-11-30T12:35:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590956~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "TANGLES",
-          "showtimes": [
-            "2026-11-29T13:35:00-05:00",
-            "2026-11-29T16:10:00-05:00",
-            "2026-11-29T18:45:00-05:00",
-            "2026-11-29T21:20:00-05:00",
-            "2026-11-30T13:35:00-05:00",
-            "2026-11-30T16:10:00-05:00",
-            "2026-11-30T18:45:00-05:00",
-            "2026-11-30T21:20:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588764~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590974~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "MOUSE",
@@ -156,11 +120,66 @@
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590981~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
+          "title": "NAZA",
+          "showtimes": [
+            "2026-11-30T10:40:00-05:00",
+            "2026-11-30T14:50:00-05:00",
+            "2026-11-30T19:40:00-05:00",
+            "2026-12-01T11:45:00-05:00",
+            "2026-12-01T14:50:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590972~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "POSSIBLE LOVE",
+          "showtimes": [
+            "2026-11-30T10:50:00-05:00",
+            "2026-12-01T10:50:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590971~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "RATE IT X",
+          "showtimes": [
+            "2026-11-30T12:35:00-05:00",
+            "2026-12-01T12:40:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590976~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
           "title": "SCENES FROM THE DIVIDE",
           "showtimes": [
             "2026-11-30T18:00:00-05:00"
           ],
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=589322~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "TANGLES",
+          "showtimes": [
+            "2026-11-30T13:35:00-05:00",
+            "2026-11-30T16:10:00-05:00",
+            "2026-11-30T18:45:00-05:00",
+            "2026-11-30T21:20:00-05:00",
+            "2026-12-01T13:35:00-05:00",
+            "2026-12-01T16:10:00-05:00",
+            "2026-12-01T18:45:00-05:00",
+            "2026-12-01T21:20:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588765~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "EVERYTIME",
+          "showtimes": [
+            "2026-12-01T18:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590492~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "MOUSE (OPEN CAPTIONING)",
+          "showtimes": [
+            "2026-12-01T16:50:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591000~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -170,84 +189,57 @@
       "status": "ok",
       "films": [
         {
-          "title": "PINOCCHIO",
-          "showtimes": [
-            "2026-11-29T23:00:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/pinocchio-ffjr-2026"
-        },
-        {
           "title": "ALL OF A SUDDEN",
           "showtimes": [
-            "2026-11-29T14:30:00-05:00",
-            "2026-11-29T18:30:00-05:00",
-            "2026-11-30T16:10:00-05:00"
+            "2026-11-30T16:10:00-05:00",
+            "2026-12-01T12:15:00-05:00",
+            "2026-12-01T16:10:00-05:00",
+            "2026-12-01T18:30:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/all-of-a-sudden"
         },
         {
           "title": "RAISE THE RED LANTERN",
           "showtimes": [
-            "2026-11-29T16:10:00-05:00",
-            "2026-11-29T18:50:00-05:00",
             "2026-11-30T13:00:00-05:00",
             "2026-11-30T15:40:00-05:00",
-            "2026-11-30T20:10:00-05:00"
+            "2026-11-30T20:10:00-05:00",
+            "2026-12-01T13:00:00-05:00",
+            "2026-12-01T15:40:00-05:00",
+            "2026-12-01T20:10:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/raise-the-red-lantern"
         },
         {
           "title": "FATHERLAND",
           "showtimes": [
-            "2026-11-29T12:30:00-05:00",
-            "2026-11-29T20:15:00-05:00",
-            "2026-11-30T20:15:00-05:00"
+            "2026-11-30T20:15:00-05:00",
+            "2026-12-01T16:00:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/fatherland"
         },
         {
           "title": "ONCE UPON A TIME IN HARLEM",
           "showtimes": [
-            "2026-11-29T13:30:00-05:00",
-            "2026-11-30T13:30:00-05:00"
+            "2026-11-30T13:30:00-05:00",
+            "2026-12-01T18:00:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/once-upon-a-time-in-harlem"
         },
         {
-          "title": "WHEN CAESAR WAS KING\nTHE COMEDY GENIUS OF SID CAESAR",
+          "title": "L'AMORE",
           "showtimes": [
-            "2026-11-29T15:30:00-05:00"
+            "2026-11-30T12:20:00-05:00",
+            "2026-12-01T14:20:00-05:00"
           ],
-          "ticketUrl": "https://my.filmforum.org/events/when-caesar-was-king-2026"
+          "ticketUrl": "https://my.filmforum.org/events/lamore-rossellini-120"
         },
         {
           "title": "ROME, OPEN CITY",
           "showtimes": [
-            "2026-11-29T13:00:00-05:00",
             "2026-11-30T14:10:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/rome-open-city-rossellini-120"
-        },
-        {
-          "title": "PAISAN",
-          "showtimes": [
-            "2026-11-29T17:50:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/paisan-rossellini-120"
-        },
-        {
-          "title": "VOYAGE TO ITALY",
-          "showtimes": [
-            "2026-11-29T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/voyage-to-italy-rossellini-120"
-        },
-        {
-          "title": "L'AMORE",
-          "showtimes": [
-            "2026-11-30T12:20:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/lamore-rossellini-120"
         },
         {
           "title": "GERMANY, YEAR ZERO",
@@ -269,6 +261,28 @@
             "2026-11-30T18:00:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/the-marriage-circle-silent-lubitsch"
+        },
+        {
+          "title": "THE FLOWERS OF ST. FRANCIS",
+          "showtimes": [
+            "2026-12-01T12:20:00-05:00",
+            "2026-12-01T20:10:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/the-flowers-of-st-francis-rossellini-120"
+        },
+        {
+          "title": "LES CARABINIERS",
+          "showtimes": [
+            "2026-12-01T16:10:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/les-carabiniers-rossellini-120"
+        },
+        {
+          "title": "THE ROSSELLINIS",
+          "showtimes": [
+            "2026-12-01T18:00:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/the-rossellinis-rossellini-120"
         }
       ]
     },
@@ -330,7 +344,9 @@
           "title": "DIGGER",
           "showtimes": [
             "2026-11-30T12:15:00-05:00",
-            "2026-11-30T16:55:00-05:00"
+            "2026-11-30T16:55:00-05:00",
+            "2026-12-01T11:55:00-05:00",
+            "2026-12-01T15:35:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-11-30"
         },
@@ -338,7 +354,9 @@
           "title": "FJORD",
           "showtimes": [
             "2026-11-30T13:00:00-05:00",
-            "2026-11-30T16:00:00-05:00"
+            "2026-11-30T16:00:00-05:00",
+            "2026-12-01T13:00:00-05:00",
+            "2026-12-01T16:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-11-30"
         },
@@ -347,7 +365,10 @@
           "showtimes": [
             "2026-11-30T12:10:00-05:00",
             "2026-11-30T14:55:00-05:00",
-            "2026-11-30T19:30:00-05:00"
+            "2026-11-30T19:30:00-05:00",
+            "2026-12-01T11:50:00-05:00",
+            "2026-12-01T13:40:00-05:00",
+            "2026-12-01T18:10:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-11-30"
         },
@@ -358,9 +379,21 @@
             "2026-11-30T14:15:00-05:00",
             "2026-11-30T15:30:00-05:00",
             "2026-11-30T17:45:00-05:00",
-            "2026-11-30T19:00:00-05:00"
+            "2026-11-30T19:00:00-05:00",
+            "2026-12-01T12:00:00-05:00",
+            "2026-12-01T14:30:00-05:00",
+            "2026-12-01T15:30:00-05:00",
+            "2026-12-01T18:00:00-05:00",
+            "2026-12-01T19:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-11-30"
+        },
+        {
+          "title": "MIDNIGHT COWBOY",
+          "showtimes": [
+            "2026-12-01T20:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-01"
         }
       ]
     },
