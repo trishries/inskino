@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T15:04:02-05:00",
+  "lastUpdated": "2026-12-03T16:57:23-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -269,7 +269,7 @@
           "showtimes": [
             "2026-12-03T17:10:00-05:00"
           ],
-          "ticketUrl": "https://my.filmforum.org/events/the-machine-to-kill-bad-people-rossellini-120-rossellini-120"
+          "ticketUrl": "https://my.filmforum.org/events/the-machine-to-kill-bad-people-rossellini-120"
         },
         {
           "title": "L'AMORE",
@@ -325,20 +325,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "SMALL, SLOW BUT STEADY",
-          "showtimes": [
-            "2026-12-03T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31557"
-        },
-        {
-          "title": "ONCE UPON A TIME IN THE WEST",
-          "showtimes": [
-            "2026-12-03T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31556"
-        },
-        {
           "title": "ALL THE LONG NIGHTS",
           "showtimes": [
             "2026-12-03T18:10:00-05:00"
@@ -381,13 +367,6 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31452"
         },
         {
-          "title": "POETRY",
-          "showtimes": [
-            "2026-12-04T14:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31459"
-        },
-        {
           "title": "TOKYO SONATA",
           "showtimes": [
             "2026-12-04T16:30:00-05:00"
@@ -425,7 +404,6 @@
         {
           "title": "DIGGER",
           "showtimes": [
-            "2026-12-03T12:30:00-05:00",
             "2026-12-03T15:25:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
@@ -433,7 +411,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-03T13:00:00-05:00",
             "2026-12-03T16:00:00-05:00",
             "2026-12-04T17:20:00-05:00"
           ],
@@ -442,7 +419,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-03T13:40:00-05:00",
             "2026-12-03T18:00:00-05:00",
             "2026-12-04T12:10:00-05:00",
             "2026-12-04T15:25:00-05:00",
@@ -473,7 +449,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-03T12:45:00-05:00",
             "2026-12-03T15:10:00-05:00",
             "2026-12-03T16:10:00-05:00",
             "2026-12-03T18:45:00-05:00",
@@ -505,13 +480,12 @@
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
-            "2026-12-03T15:30:00-05:00",
             "2026-12-03T19:00:00-05:00",
             "2026-12-03T22:15:00-05:00",
             "2026-12-04T15:45:00-05:00",
             "2026-12-04T21:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3241/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3242/seats"
         },
         {
           "title": "Ray Gunn",
