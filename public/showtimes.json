@@ -1,19 +1,11 @@
 {
-  "lastUpdated": "2026-12-02T12:58:22-05:00",
+  "lastUpdated": "2026-12-02T23:50:38-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
-      "status": "ok",
-      "films": [
-        {
-          "title": "MILLENNIUM FILM JOURNAL NO. 84 LAUNCH SCREENING",
-          "showtimes": [
-            "2026-12-02T19:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5892?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        }
-      ]
+      "status": "empty",
+      "films": []
     },
     {
       "name": "IFC Center",
@@ -100,6 +92,7 @@
             "2026-12-02T21:40:00-05:00",
             "2026-12-03T13:10:00-05:00",
             "2026-12-03T16:00:00-05:00",
+            "2026-12-03T18:50:00-05:00",
             "2026-12-03T21:05:00-05:00"
           ],
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591014~8722a542-64c1-4c0b-af02-c3e8a239d769& "
@@ -252,41 +245,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "IN BED WITH VICTORIA",
-          "showtimes": [
-            "2026-12-02T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31549"
-        },
-        {
-          "title": "THE PIANO",
-          "showtimes": [
-            "2026-12-02T16:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31550"
-        },
-        {
-          "title": "AN AUTUMN AFTERNOON",
-          "showtimes": [
-            "2026-12-02T18:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31555"
-        },
-        {
-          "title": "SHUTTER ISLAND",
-          "showtimes": [
-            "2026-12-02T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31551"
-        },
-        {
-          "title": "THE COCKPIT",
-          "showtimes": [
-            "2026-12-02T20:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31554"
-        },
-        {
           "title": "A CLOCKWORK ORANGE",
           "showtimes": [
             "2026-12-02T21:30:00-05:00"
@@ -359,63 +317,50 @@
         {
           "title": "DIGGER",
           "showtimes": [
-            "2026-12-02T11:55:00-05:00",
-            "2026-12-02T15:35:00-05:00",
             "2026-12-03T12:30:00-05:00",
             "2026-12-03T15:25:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-02"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
         },
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-02T13:00:00-05:00",
-            "2026-12-02T16:00:00-05:00",
             "2026-12-03T13:00:00-05:00",
             "2026-12-03T16:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-02"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
         },
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-02T11:50:00-05:00",
-            "2026-12-02T13:40:00-05:00",
-            "2026-12-02T18:10:00-05:00",
             "2026-12-03T11:55:00-05:00",
             "2026-12-03T13:40:00-05:00",
             "2026-12-03T18:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-02"
-        },
-        {
-          "title": "MIDNIGHT COWBOY",
-          "showtimes": [
-            "2026-12-02T20:00:00-05:00",
-            "2026-12-03T19:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-02"
-        },
-        {
-          "title": "YOU CAN SEE EVERYTHING",
-          "showtimes": [
-            "2026-12-02T12:00:00-05:00",
-            "2026-12-02T14:30:00-05:00",
-            "2026-12-02T15:30:00-05:00",
-            "2026-12-02T18:00:00-05:00",
-            "2026-12-02T19:00:00-05:00",
-            "2026-12-03T12:45:00-05:00",
-            "2026-12-03T15:10:00-05:00",
-            "2026-12-03T16:10:00-05:00",
-            "2026-12-03T18:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-02"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
         },
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
             "2026-12-03T19:00:00-05:00",
             "2026-12-03T19:35:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
+        },
+        {
+          "title": "MIDNIGHT COWBOY",
+          "showtimes": [
+            "2026-12-03T19:45:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
+        },
+        {
+          "title": "YOU CAN SEE EVERYTHING",
+          "showtimes": [
+            "2026-12-03T12:45:00-05:00",
+            "2026-12-03T15:10:00-05:00",
+            "2026-12-03T16:10:00-05:00",
+            "2026-12-03T18:45:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-03"
         }
@@ -429,15 +374,12 @@
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
-            "2026-12-02T15:30:00-05:00",
-            "2026-12-02T19:00:00-05:00",
-            "2026-12-02T22:15:00-05:00",
             "2026-12-03T12:00:00-05:00",
             "2026-12-03T15:30:00-05:00",
             "2026-12-03T19:00:00-05:00",
             "2026-12-03T22:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3237/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3240/seats"
         }
       ]
     },
