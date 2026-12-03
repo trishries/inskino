@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T12:07:45-05:00",
+  "lastUpdated": "2026-12-03T15:04:02-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -442,7 +442,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-03T11:55:00-05:00",
             "2026-12-03T13:40:00-05:00",
             "2026-12-03T18:00:00-05:00",
             "2026-12-04T12:10:00-05:00",
@@ -506,14 +505,13 @@
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
-            "2026-12-03T12:00:00-05:00",
             "2026-12-03T15:30:00-05:00",
             "2026-12-03T19:00:00-05:00",
             "2026-12-03T22:15:00-05:00",
             "2026-12-04T15:45:00-05:00",
             "2026-12-04T21:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3240/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3241/seats"
         },
         {
           "title": "Ray Gunn",
