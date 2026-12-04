@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T14:30:48-05:00",
+  "lastUpdated": "2026-12-04T17:25:21-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -337,20 +337,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "POETRY",
-          "showtimes": [
-            "2026-12-04T14:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31459"
-        },
-        {
-          "title": "TOKYO SONATA",
-          "showtimes": [
-            "2026-12-04T16:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31453"
-        },
-        {
           "title": "KEANE",
           "showtimes": [
             "2026-12-04T17:00:00-05:00"
@@ -445,8 +431,6 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-04T12:00:00-05:00",
-            "2026-12-04T14:10:00-05:00",
             "2026-12-04T16:20:00-05:00",
             "2026-12-04T18:30:00-05:00",
             "2026-12-04T20:45:00-05:00",
@@ -469,7 +453,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-04T12:10:00-05:00",
             "2026-12-04T15:25:00-05:00",
             "2026-12-04T21:35:00-05:00",
             "2026-12-05T12:10:00-05:00",
@@ -481,7 +464,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-04T12:15:00-05:00",
             "2026-12-04T15:00:00-05:00",
             "2026-12-04T17:10:00-05:00",
             "2026-12-04T19:15:00-05:00",
@@ -496,7 +478,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-04T12:05:00-05:00",
             "2026-12-04T14:45:00-05:00",
             "2026-12-04T18:15:00-05:00",
             "2026-12-04T20:15:00-05:00",
@@ -515,16 +496,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-04T15:45:00-05:00",
-            "2026-12-04T21:55:00-05:00",
-            "2026-12-05T15:45:00-05:00",
-            "2026-12-05T21:55:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3346/seats"
-        },
-        {
           "title": "Ray Gunn",
           "showtimes": [
             "2026-12-04T19:00:00-05:00",
@@ -533,6 +504,15 @@
             "2026-12-05T19:00:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3271/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-04T21:55:00-05:00",
+            "2026-12-05T15:45:00-05:00",
+            "2026-12-05T21:55:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3347/seats"
         }
       ]
     },
