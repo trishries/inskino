@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T09:14:09-05:00",
+  "lastUpdated": "2026-12-05T13:59:59-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -193,6 +193,7 @@
         {
           "title": "NUISANCE BEAR",
           "showtimes": [
+            "2026-12-05T11:30:00-05:00",
             "2026-12-05T13:40:00-05:00",
             "2026-12-05T18:30:00-05:00",
             "2026-12-05T21:20:00-05:00",
@@ -200,7 +201,7 @@
             "2026-12-06T18:30:00-05:00",
             "2026-12-06T21:20:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591701~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592241~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "POSSIBLE LOVE",
@@ -352,21 +353,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "KAILI BLUES",
-          "showtimes": [
-            "2026-12-05T11:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31460"
-        },
-        {
-          "title": "LADY KILLER",
-          "showtimes": [
-            "2026-12-05T11:15:00-05:00",
-            "2026-12-06T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31461"
-        },
-        {
           "title": "THE SAGA OF ANATAHAN",
           "showtimes": [
             "2026-12-05T13:15:00-05:00"
@@ -393,6 +379,13 @@
             "2026-12-05T18:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31464"
+        },
+        {
+          "title": "TAXI DRIVER",
+          "showtimes": [
+            "2026-12-05T20:40:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31465"
         },
         {
           "title": "IT FOLLOWS",
@@ -449,6 +442,13 @@
             "2026-12-06T18:45:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31476"
+        },
+        {
+          "title": "LADY KILLER",
+          "showtimes": [
+            "2026-12-06T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31479"
         },
         {
           "title": "STALKER",
@@ -541,18 +541,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "Ray Gunn",
-          "showtimes": [
-            "2026-12-05T10:00:00-05:00",
-            "2026-12-05T12:50:00-05:00",
-            "2026-12-05T19:00:00-05:00",
-            "2026-12-06T10:00:00-05:00",
-            "2026-12-06T12:50:00-05:00",
-            "2026-12-06T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3274/seats"
-        },
-        {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
             "2026-12-05T15:45:00-05:00",
@@ -561,6 +549,16 @@
             "2026-12-06T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3348/seats"
+        },
+        {
+          "title": "Ray Gunn",
+          "showtimes": [
+            "2026-12-05T19:00:00-05:00",
+            "2026-12-06T10:00:00-05:00",
+            "2026-12-06T12:50:00-05:00",
+            "2026-12-06T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3272/seats"
         }
       ]
     },
