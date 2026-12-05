@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T17:25:21-05:00",
+  "lastUpdated": "2026-12-04T20:32:45-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -7,33 +7,18 @@
       "status": "ok",
       "films": [
         {
-          "title": "NEW YORKERS + BEFORE THE FIRST WORD",
-          "showtimes": [
-            "2026-12-04T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5894?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "EVERY CONTACT LEAVES A TRACE",
-          "showtimes": [
-            "2026-12-04T19:00:00-05:00",
-            "2026-12-05T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5896?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "BRIGHTON BEACH",
-          "showtimes": [
-            "2026-12-04T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5895?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
           "title": "PARADOX ON 72ND STREET",
           "showtimes": [
             "2026-12-05T17:15:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5897?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "EVERY CONTACT LEAVES A TRACE",
+          "showtimes": [
+            "2026-12-05T17:30:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5900?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         },
         {
           "title": "THE SOCIAL LIFE OF SMALL URBAN SPACES",
@@ -337,13 +322,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "KEANE",
-          "showtimes": [
-            "2026-12-04T17:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31458"
-        },
-        {
           "title": "MICHAEL MANN'S MANHUNTER: THE FINAL CUT",
           "showtimes": [
             "2026-12-04T22:00:00-05:00"
@@ -387,13 +365,6 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31462"
         },
         {
-          "title": "THE INUGAMI FAMILY",
-          "showtimes": [
-            "2026-12-05T15:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31484"
-        },
-        {
           "title": "TIME INDEFINITE",
           "showtimes": [
             "2026-12-05T15:20:00-05:00"
@@ -406,13 +377,6 @@
             "2026-12-05T18:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31464"
-        },
-        {
-          "title": "TAXI DRIVER",
-          "showtimes": [
-            "2026-12-05T20:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31465"
         },
         {
           "title": "SALÒ, OR THE 120 DAYS OF SODOM",
@@ -431,7 +395,6 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-04T16:20:00-05:00",
             "2026-12-04T18:30:00-05:00",
             "2026-12-04T20:45:00-05:00",
             "2026-12-05T12:00:00-05:00",
@@ -453,7 +416,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-04T15:25:00-05:00",
             "2026-12-04T21:35:00-05:00",
             "2026-12-05T12:10:00-05:00",
             "2026-12-05T15:25:00-05:00",
@@ -464,7 +426,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-04T15:00:00-05:00",
             "2026-12-04T17:10:00-05:00",
             "2026-12-04T19:15:00-05:00",
             "2026-12-04T21:30:00-05:00",
@@ -478,7 +439,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-04T14:45:00-05:00",
             "2026-12-04T18:15:00-05:00",
             "2026-12-04T20:15:00-05:00",
             "2026-12-05T12:05:00-05:00",
@@ -496,16 +456,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "Ray Gunn",
-          "showtimes": [
-            "2026-12-04T19:00:00-05:00",
-            "2026-12-05T10:00:00-05:00",
-            "2026-12-05T12:50:00-05:00",
-            "2026-12-05T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3271/seats"
-        },
-        {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
             "2026-12-04T21:55:00-05:00",
@@ -513,6 +463,15 @@
             "2026-12-05T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3347/seats"
+        },
+        {
+          "title": "Ray Gunn",
+          "showtimes": [
+            "2026-12-05T10:00:00-05:00",
+            "2026-12-05T12:50:00-05:00",
+            "2026-12-05T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3274/seats"
         }
       ]
     },
