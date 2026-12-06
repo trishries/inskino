@@ -1,48 +1,11 @@
 {
-  "lastUpdated": "2026-12-05T17:14:21-05:00",
+  "lastUpdated": "2026-12-05T19:45:32-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "PARADOX ON 72ND STREET",
-          "showtimes": [
-            "2026-12-05T17:15:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5897?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "EVERY CONTACT LEAVES A TRACE",
-          "showtimes": [
-            "2026-12-05T17:30:00-05:00",
-            "2026-12-06T20:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5900?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "THE SOCIAL LIFE OF SMALL URBAN SPACES",
-          "showtimes": [
-            "2026-12-05T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5898?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "PRECIPICE",
-          "showtimes": [
-            "2026-12-05T20:00:00-05:00",
-            "2026-12-06T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5901?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "WHAT IS THE CITY BUT THE PEOPLE?",
-          "showtimes": [
-            "2026-12-05T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5899?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "CINEXPÉRIMENTAUX: A MEETING WITH ABIGAIL CHILD",
           "showtimes": [
@@ -58,11 +21,25 @@
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5903?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         },
         {
+          "title": "PRECIPICE",
+          "showtimes": [
+            "2026-12-06T17:30:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5904?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
           "title": "THE REBUILDING OF MASCOT FLATS",
           "showtimes": [
             "2026-12-06T19:30:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5905?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "EVERY CONTACT LEAVES A TRACE",
+          "showtimes": [
+            "2026-12-06T20:00:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5906?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         }
       ]
     },
@@ -353,18 +330,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "ACE PRESENTS: DAY NIGHT DAY NIGHT",
+          "title": "TOKYO SONATA",
           "showtimes": [
-            "2026-12-05T18:00:00-05:00"
+            "2026-12-05T20:35:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31464"
-        },
-        {
-          "title": "TAXI DRIVER",
-          "showtimes": [
-            "2026-12-05T20:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31465"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31468"
         },
         {
           "title": "IT FOLLOWS",
@@ -453,7 +423,6 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-05T16:20:00-05:00",
             "2026-12-05T18:30:00-05:00",
             "2026-12-05T20:45:00-05:00",
             "2026-12-06T12:45:00-05:00",
@@ -474,7 +443,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-05T15:25:00-05:00",
             "2026-12-05T21:35:00-05:00",
             "2026-12-06T12:10:00-05:00",
             "2026-12-06T15:25:00-05:00",
@@ -498,7 +466,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-05T14:45:00-05:00",
             "2026-12-05T18:15:00-05:00",
             "2026-12-05T20:15:00-05:00",
             "2026-12-06T12:00:00-05:00",
@@ -515,16 +482,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "Ray Gunn",
-          "showtimes": [
-            "2026-12-05T19:00:00-05:00",
-            "2026-12-06T10:00:00-05:00",
-            "2026-12-06T12:50:00-05:00",
-            "2026-12-06T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3272/seats"
-        },
-        {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
             "2026-12-05T21:55:00-05:00",
@@ -532,6 +489,15 @@
             "2026-12-06T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3349/seats"
+        },
+        {
+          "title": "Ray Gunn",
+          "showtimes": [
+            "2026-12-06T10:00:00-05:00",
+            "2026-12-06T12:50:00-05:00",
+            "2026-12-06T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3277/seats"
         }
       ]
     },
