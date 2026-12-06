@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T09:18:46-05:00",
+  "lastUpdated": "2026-12-06T13:58:17-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -309,20 +309,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "POETRY",
-          "showtimes": [
-            "2026-12-06T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31472"
-        },
-        {
-          "title": "WILD BOYS OF THE ROAD",
-          "showtimes": [
-            "2026-12-06T12:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31473"
-        },
-        {
           "title": "NAYAK (THE HERO)",
           "showtimes": [
             "2026-12-06T13:45:00-05:00"
@@ -356,13 +342,6 @@
             "2026-12-06T19:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31479"
-        },
-        {
-          "title": "STALKER",
-          "showtimes": [
-            "2026-12-06T21:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31477"
         },
         {
           "title": "THE INUGAMI FAMILY",
@@ -481,21 +460,19 @@
       "status": "ok",
       "films": [
         {
-          "title": "Ray Gunn",
-          "showtimes": [
-            "2026-12-06T10:00:00-05:00",
-            "2026-12-06T12:50:00-05:00",
-            "2026-12-06T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3277/seats"
-        },
-        {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
             "2026-12-06T15:45:00-05:00",
             "2026-12-06T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3350/seats"
+        },
+        {
+          "title": "Ray Gunn",
+          "showtimes": [
+            "2026-12-06T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3275/seats"
         }
       ]
     },
