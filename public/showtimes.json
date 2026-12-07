@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T19:57:18-05:00",
+  "lastUpdated": "2026-12-06T22:58:03-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -280,20 +280,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "STALKER",
-          "showtimes": [
-            "2026-12-06T21:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31477"
-        },
-        {
-          "title": "THE INUGAMI FAMILY",
-          "showtimes": [
-            "2026-12-06T21:10:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31478"
-        },
-        {
           "title": "SUZHOU RIVER",
           "showtimes": [
             "2026-12-07T16:30:00-05:00"
@@ -338,70 +324,55 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-06T17:20:00-05:00",
-            "2026-12-06T19:30:00-05:00",
             "2026-12-07T12:05:00-05:00",
             "2026-12-07T16:10:00-05:00",
             "2026-12-07T20:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-06"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-06T17:10:00-05:00",
             "2026-12-07T14:10:00-05:00",
             "2026-12-07T17:10:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-06"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-06T20:00:00-05:00",
             "2026-12-07T12:10:00-05:00",
             "2026-12-07T14:20:00-05:00",
             "2026-12-07T20:05:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-06"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-06T17:40:00-05:00",
-            "2026-12-06T19:45:00-05:00",
             "2026-12-07T12:00:00-05:00",
             "2026-12-07T14:00:00-05:00",
             "2026-12-07T16:00:00-05:00",
             "2026-12-07T18:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-06"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-06T18:30:00-05:00",
             "2026-12-07T11:55:00-05:00",
             "2026-12-07T15:20:00-05:00",
             "2026-12-07T18:45:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-06"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         }
       ]
     },
     {
       "name": "Paris Theater",
       "url": "https://www.paristheaternyc.com",
-      "status": "ok",
-      "films": [
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-06T21:55:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3351/seats"
-        }
-      ]
+      "status": "empty",
+      "films": []
     },
     {
       "name": "Cherry Lane Theatre",
