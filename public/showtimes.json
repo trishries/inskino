@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T17:18:56-05:00",
+  "lastUpdated": "2026-12-06T19:57:18-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -7,27 +7,12 @@
       "status": "ok",
       "films": [
         {
-          "title": "PRECIPICE",
-          "showtimes": [
-            "2026-12-06T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5904?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "THE REBUILDING OF MASCOT FLATS",
-          "showtimes": [
-            "2026-12-06T19:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5905?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
           "title": "EVERY CONTACT LEAVES A TRACE",
           "showtimes": [
-            "2026-12-06T20:00:00-05:00",
             "2026-12-07T18:30:00-05:00",
             "2026-12-07T20:45:00-05:00"
           ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5906?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5907?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         },
         {
           "title": "BREAK AND ENTER",
@@ -295,20 +280,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE CELEBRATION",
-          "showtimes": [
-            "2026-12-06T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31476"
-        },
-        {
-          "title": "LADY KILLER",
-          "showtimes": [
-            "2026-12-06T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31479"
-        },
-        {
           "title": "STALKER",
           "showtimes": [
             "2026-12-06T21:00:00-05:00"
@@ -378,7 +349,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-06T14:15:00-05:00",
             "2026-12-06T17:10:00-05:00",
             "2026-12-07T14:10:00-05:00",
             "2026-12-07T17:10:00-05:00"
@@ -388,7 +358,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-06T15:25:00-05:00",
             "2026-12-06T20:00:00-05:00",
             "2026-12-07T12:10:00-05:00",
             "2026-12-07T14:20:00-05:00",
@@ -399,7 +368,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-06T15:15:00-05:00",
             "2026-12-06T17:40:00-05:00",
             "2026-12-06T19:45:00-05:00",
             "2026-12-07T12:00:00-05:00",
@@ -412,7 +380,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-06T15:00:00-05:00",
             "2026-12-06T18:30:00-05:00",
             "2026-12-07T11:55:00-05:00",
             "2026-12-07T15:20:00-05:00",
@@ -427,13 +394,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Ray Gunn",
-          "showtimes": [
-            "2026-12-06T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3275/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
