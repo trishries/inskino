@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T22:58:03-05:00",
+  "lastUpdated": "2026-12-07T11:53:25-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -27,6 +27,34 @@
             "2026-12-07T20:30:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5909?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "CINEXPÉRIMENTAUX: A MEETING WITH ABIGAIL CHILD",
+          "showtimes": [
+            "2026-12-08T18:30:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5911?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "URBAN VIDEO PROJECT",
+          "showtimes": [
+            "2026-12-08T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5912?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "PRECIPICE",
+          "showtimes": [
+            "2026-12-08T20:45:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5913?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "SUBWAY CITY",
+          "showtimes": [
+            "2026-12-08T21:00:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5914?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         }
       ]
     },
@@ -38,125 +66,45 @@
         {
           "title": "THE DEVILS",
           "showtimes": [
-            "2026-12-06T10:50:00-05:00",
-            "2026-12-06T15:50:00-05:00",
-            "2026-12-06T20:50:00-05:00",
             "2026-12-07T11:00:00-05:00",
             "2026-12-07T15:50:00-05:00",
-            "2026-12-07T20:50:00-05:00"
+            "2026-12-07T20:50:00-05:00",
+            "2026-12-08T11:00:00-05:00",
+            "2026-12-08T15:50:00-05:00",
+            "2026-12-08T20:50:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591724~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591747~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "A FOX UNDER A PINK MOON",
           "showtimes": [
-            "2026-12-06T12:20:00-05:00",
-            "2026-12-06T14:20:00-05:00",
-            "2026-12-06T19:15:00-05:00",
             "2026-12-07T12:20:00-05:00",
             "2026-12-07T14:20:00-05:00",
-            "2026-12-07T19:05:00-05:00"
+            "2026-12-07T19:05:00-05:00",
+            "2026-12-08T12:20:00-05:00",
+            "2026-12-08T14:20:00-05:00",
+            "2026-12-08T19:05:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591728~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591750~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HISTORY OF CONCRETE",
           "showtimes": [
-            "2026-12-06T13:45:00-05:00",
-            "2026-12-06T18:45:00-05:00",
-            "2026-12-06T21:15:00-05:00",
             "2026-12-07T13:45:00-05:00",
-            "2026-12-07T21:05:00-05:00"
+            "2026-12-07T21:05:00-05:00",
+            "2026-12-08T13:45:00-05:00",
+            "2026-12-08T18:40:00-05:00",
+            "2026-12-08T21:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591731~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591754~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HOST",
           "showtimes": [
-            "2026-12-06T16:25:00-05:00",
-            "2026-12-07T16:25:00-05:00"
+            "2026-12-07T16:25:00-05:00",
+            "2026-12-08T16:25:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591736~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "IT'S A WONDERFUL LIFE",
-          "showtimes": [
-            "2026-12-06T10:35:00-05:00",
-            "2026-12-06T13:20:00-05:00",
-            "2026-12-06T16:10:00-05:00",
-            "2026-12-06T19:00:00-05:00",
-            "2026-12-06T21:45:00-05:00",
-            "2026-12-07T10:35:00-05:00",
-            "2026-12-07T13:20:00-05:00",
-            "2026-12-07T16:10:00-05:00",
-            "2026-12-07T19:00:00-05:00",
-            "2026-12-07T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591723~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "JOSEPHINE",
-          "showtimes": [
-            "2026-12-06T16:20:00-05:00",
-            "2026-12-06T21:05:00-05:00",
-            "2026-12-07T16:20:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591733~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "LET'S KEEP THIS CONVERSATION TO A MINIMUM",
-          "showtimes": [
-            "2026-12-06T10:45:00-05:00",
-            "2026-12-07T10:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588803~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "MOUSE",
-          "showtimes": [
-            "2026-12-06T11:20:00-05:00",
-            "2026-12-07T15:50:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592087~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "MOUSE (OPEN CAPTIONING)",
-          "showtimes": [
-            "2026-12-06T16:05:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592084~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "NAZA",
-          "showtimes": [
-            "2026-12-06T10:40:00-05:00",
-            "2026-12-06T14:25:00-05:00",
-            "2026-12-06T19:05:00-05:00",
-            "2026-12-07T10:40:00-05:00",
-            "2026-12-07T14:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591725~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "NUISANCE BEAR",
-          "showtimes": [
-            "2026-12-06T13:15:00-05:00",
-            "2026-12-06T18:30:00-05:00",
-            "2026-12-06T21:20:00-05:00",
-            "2026-12-07T11:30:00-05:00",
-            "2026-12-07T13:40:00-05:00",
-            "2026-12-07T18:30:00-05:00",
-            "2026-12-07T21:35:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590639~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "POSSIBLE LOVE",
-          "showtimes": [
-            "2026-12-06T11:15:00-05:00",
-            "2026-12-07T11:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591726~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591759~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "HUNDREDS OF BEAVERS",
@@ -165,6 +113,78 @@
             "2026-12-07T21:15:00-05:00"
           ],
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=590637~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "IT'S A WONDERFUL LIFE",
+          "showtimes": [
+            "2026-12-07T10:35:00-05:00",
+            "2026-12-07T13:20:00-05:00",
+            "2026-12-07T16:10:00-05:00",
+            "2026-12-07T19:00:00-05:00",
+            "2026-12-07T21:45:00-05:00",
+            "2026-12-08T10:35:00-05:00",
+            "2026-12-08T13:20:00-05:00",
+            "2026-12-08T16:10:00-05:00",
+            "2026-12-08T19:00:00-05:00",
+            "2026-12-08T21:45:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591746~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "JOSEPHINE",
+          "showtimes": [
+            "2026-12-07T16:20:00-05:00",
+            "2026-12-08T16:20:00-05:00",
+            "2026-12-08T21:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591757~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "LET'S KEEP THIS CONVERSATION TO A MINIMUM",
+          "showtimes": [
+            "2026-12-07T10:45:00-05:00",
+            "2026-12-08T10:45:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588804~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "MOUSE",
+          "showtimes": [
+            "2026-12-07T15:50:00-05:00",
+            "2026-12-08T16:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592082~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "NAZA",
+          "showtimes": [
+            "2026-12-07T10:40:00-05:00",
+            "2026-12-07T14:25:00-05:00",
+            "2026-12-08T14:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591745~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "NUISANCE BEAR",
+          "showtimes": [
+            "2026-12-07T11:30:00-05:00",
+            "2026-12-07T13:40:00-05:00",
+            "2026-12-07T18:30:00-05:00",
+            "2026-12-07T21:35:00-05:00",
+            "2026-12-08T11:30:00-05:00",
+            "2026-12-08T13:40:00-05:00",
+            "2026-12-08T18:30:00-05:00",
+            "2026-12-08T21:35:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591749~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "POSSIBLE LOVE",
+          "showtimes": [
+            "2026-12-07T11:15:00-05:00",
+            "2026-12-08T11:15:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591748~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -174,57 +194,47 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE BELLS OF ST. MARY'S",
-          "showtimes": [
-            "2026-12-06T23:00:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/the-bells-of-st-marys-ffjr-2026"
-        },
-        {
           "title": "THE FRIEND'S HOUSE IS HERE",
           "showtimes": [
-            "2026-12-06T13:30:00-05:00",
-            "2026-12-06T15:45:00-05:00",
-            "2026-12-06T18:00:00-05:00",
-            "2026-12-06T20:15:00-05:00",
-            "2026-12-06T23:15:00-05:00",
             "2026-12-07T13:00:00-05:00",
             "2026-12-07T15:15:00-05:00",
             "2026-12-07T17:30:00-05:00",
-            "2026-12-07T19:45:00-05:00"
+            "2026-12-07T19:45:00-05:00",
+            "2026-12-08T13:00:00-05:00",
+            "2026-12-08T15:15:00-05:00",
+            "2026-12-08T19:45:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/the-friends-house-is-here"
         },
         {
           "title": "ALL OF A SUDDEN",
           "showtimes": [
-            "2026-12-06T14:30:00-05:00",
-            "2026-12-06T18:30:00-05:00",
             "2026-12-07T12:15:00-05:00",
-            "2026-12-07T14:30:00-05:00"
+            "2026-12-07T14:30:00-05:00",
+            "2026-12-08T14:30:00-05:00",
+            "2026-12-08T18:30:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/all-of-a-sudden"
         },
         {
           "title": "FATHERLAND",
           "showtimes": [
-            "2026-12-06T20:15:00-05:00",
-            "2026-12-07T20:15:00-05:00"
+            "2026-12-07T20:15:00-05:00",
+            "2026-12-08T16:10:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/fatherland"
         },
         {
           "title": "ONCE UPON A TIME IN HARLEM",
           "showtimes": [
-            "2026-12-06T12:20:00-05:00",
-            "2026-12-07T18:00:00-05:00"
+            "2026-12-07T18:00:00-05:00",
+            "2026-12-08T12:20:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/once-upon-a-time-in-harlem"
         },
         {
           "title": "THE FLOWERS OF ST. FRANCIS",
           "showtimes": [
-            "2026-12-06T13:40:00-05:00",
             "2026-12-07T12:20:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/the-flowers-of-st-francis-rossellini-120"
@@ -232,29 +242,15 @@
         {
           "title": "JOAN OF ARC AT THE STAKE",
           "showtimes": [
-            "2026-12-06T15:40:00-05:00",
             "2026-12-07T14:20:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/joan-of-arc-at-the-stake-rossellini-120"
         },
         {
-          "title": "JOAN OF ARC (1948)",
-          "showtimes": [
-            "2026-12-06T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/joan-of-arc-rossellini-120"
-        },
-        {
-          "title": "L'AMORE",
-          "showtimes": [
-            "2026-12-06T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/lamore-rossellini-120"
-        },
-        {
           "title": "VOYAGE TO ITALY",
           "showtimes": [
-            "2026-12-07T16:10:00-05:00"
+            "2026-12-07T16:10:00-05:00",
+            "2026-12-08T21:10:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/voyage-to-italy-rossellini-120"
         },
@@ -271,6 +267,34 @@
             "2026-12-07T18:20:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/i-dont-want-to-be-a-man-silent-lubitsch"
+        },
+        {
+          "title": "FEAR",
+          "showtimes": [
+            "2026-12-08T12:20:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/fear-rossellini-120"
+        },
+        {
+          "title": "ROME, OPEN CITY",
+          "showtimes": [
+            "2026-12-08T14:10:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/rome-open-city-rossellini-120"
+        },
+        {
+          "title": "ANNO UNO",
+          "showtimes": [
+            "2026-12-08T16:25:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/anno-uno-rossellini-120"
+        },
+        {
+          "title": "VIVA ITALIA!",
+          "showtimes": [
+            "2026-12-08T18:50:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/viva-italia-rossellini-120"
         }
       ]
     },
@@ -326,7 +350,10 @@
           "showtimes": [
             "2026-12-07T12:05:00-05:00",
             "2026-12-07T16:10:00-05:00",
-            "2026-12-07T20:00:00-05:00"
+            "2026-12-07T20:00:00-05:00",
+            "2026-12-08T13:00:00-05:00",
+            "2026-12-08T16:10:00-05:00",
+            "2026-12-08T20:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
@@ -334,7 +361,8 @@
           "title": "FJORD",
           "showtimes": [
             "2026-12-07T14:10:00-05:00",
-            "2026-12-07T17:10:00-05:00"
+            "2026-12-07T17:10:00-05:00",
+            "2026-12-08T15:10:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
@@ -343,7 +371,10 @@
           "showtimes": [
             "2026-12-07T12:10:00-05:00",
             "2026-12-07T14:20:00-05:00",
-            "2026-12-07T20:05:00-05:00"
+            "2026-12-07T20:05:00-05:00",
+            "2026-12-08T12:10:00-05:00",
+            "2026-12-08T14:10:00-05:00",
+            "2026-12-08T18:05:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
@@ -353,7 +384,11 @@
             "2026-12-07T12:00:00-05:00",
             "2026-12-07T14:00:00-05:00",
             "2026-12-07T16:00:00-05:00",
-            "2026-12-07T18:00:00-05:00"
+            "2026-12-07T18:00:00-05:00",
+            "2026-12-08T12:00:00-05:00",
+            "2026-12-08T14:00:00-05:00",
+            "2026-12-08T16:00:00-05:00",
+            "2026-12-08T18:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
         },
@@ -362,17 +397,42 @@
           "showtimes": [
             "2026-12-07T11:55:00-05:00",
             "2026-12-07T15:20:00-05:00",
-            "2026-12-07T18:45:00-05:00"
+            "2026-12-07T18:45:00-05:00",
+            "2026-12-08T11:55:00-05:00",
+            "2026-12-08T15:20:00-05:00",
+            "2026-12-08T18:45:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
+        },
+        {
+          "title": "LAST TANGO IN PARIS",
+          "showtimes": [
+            "2026-12-08T19:50:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         }
       ]
     },
     {
       "name": "Paris Theater",
       "url": "https://www.paristheaternyc.com",
-      "status": "empty",
-      "films": []
+      "status": "ok",
+      "films": [
+        {
+          "title": "Ink",
+          "showtimes": [
+            "2026-12-08T19:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3297/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-08T22:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3352/seats"
+        }
+      ]
     },
     {
       "name": "Cherry Lane Theatre",
