@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-07T19:12:02-05:00",
+  "lastUpdated": "2026-12-07T23:10:59-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -283,11 +283,18 @@
       "status": "ok",
       "films": [
         {
-          "title": "MEMBERS ONLY: FILIPIÑANA",
+          "title": "SUZHOU RIVER",
           "showtimes": [
-            "2026-12-07T18:30:00-05:00"
+            "2026-12-07T16:30:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31663"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31661"
+        },
+        {
+          "title": "SIBYL",
+          "showtimes": [
+            "2026-12-07T16:45:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31656"
         },
         {
           "title": "ANA AND THE WOLVES",
@@ -320,57 +327,51 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-07T20:00:00-05:00",
             "2026-12-08T13:00:00-05:00",
             "2026-12-08T16:10:00-05:00",
             "2026-12-08T20:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         },
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-07T17:10:00-05:00",
             "2026-12-08T15:10:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         },
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-07T20:05:00-05:00",
             "2026-12-08T12:10:00-05:00",
             "2026-12-08T14:10:00-05:00",
             "2026-12-08T18:05:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         },
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-07T18:00:00-05:00",
             "2026-12-08T12:00:00-05:00",
             "2026-12-08T14:00:00-05:00",
             "2026-12-08T16:00:00-05:00",
             "2026-12-08T18:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
-        },
-        {
-          "title": "YOU CAN SEE EVERYTHING",
-          "showtimes": [
-            "2026-12-07T15:20:00-05:00",
-            "2026-12-07T18:45:00-05:00",
-            "2026-12-08T11:55:00-05:00",
-            "2026-12-08T15:20:00-05:00",
-            "2026-12-08T18:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-07"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         },
         {
           "title": "LAST TANGO IN PARIS",
           "showtimes": [
             "2026-12-08T19:50:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
+        },
+        {
+          "title": "YOU CAN SEE EVERYTHING",
+          "showtimes": [
+            "2026-12-08T11:55:00-05:00",
+            "2026-12-08T15:20:00-05:00",
+            "2026-12-08T18:45:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         }
