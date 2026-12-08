@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T11:34:47-05:00",
+  "lastUpdated": "2026-12-08T17:09:03-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -63,16 +63,6 @@
       "url": "https://www.ifccenter.com",
       "status": "ok",
       "films": [
-        {
-          "title": "THE DEVILS",
-          "showtimes": [
-            "2026-12-08T11:00:00-05:00",
-            "2026-12-08T15:50:00-05:00",
-            "2026-12-08T20:50:00-05:00",
-            "2026-12-09T20:50:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591768~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
         {
           "title": "A FOX UNDER A PINK MOON",
           "showtimes": [
@@ -350,7 +340,6 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-08T13:00:00-05:00",
             "2026-12-08T16:10:00-05:00",
             "2026-12-08T20:00:00-05:00",
             "2026-12-09T12:05:00-05:00",
@@ -372,8 +361,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-08T12:10:00-05:00",
-            "2026-12-08T14:10:00-05:00",
             "2026-12-08T18:05:00-05:00",
             "2026-12-09T11:50:00-05:00",
             "2026-12-09T14:15:00-05:00",
@@ -384,8 +371,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-08T12:00:00-05:00",
-            "2026-12-08T14:00:00-05:00",
             "2026-12-08T16:00:00-05:00",
             "2026-12-08T18:00:00-05:00",
             "2026-12-09T12:00:00-05:00",
@@ -406,7 +391,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-08T11:55:00-05:00",
             "2026-12-08T15:20:00-05:00",
             "2026-12-08T18:45:00-05:00",
             "2026-12-09T11:55:00-05:00",
@@ -423,20 +407,18 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-08T12:00:00-05:00",
-            "2026-12-08T15:15:00-05:00",
-            "2026-12-08T22:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3363/seats"
-        },
-        {
           "title": "Ink",
           "showtimes": [
             "2026-12-08T19:00:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3297/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-08T22:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3352/seats"
         }
       ]
     },
