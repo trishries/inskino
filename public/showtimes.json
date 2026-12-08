@@ -1,33 +1,11 @@
 {
-  "lastUpdated": "2026-12-07T11:53:25-05:00",
+  "lastUpdated": "2026-12-07T19:12:02-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EVERY CONTACT LEAVES A TRACE",
-          "showtimes": [
-            "2026-12-07T18:30:00-05:00",
-            "2026-12-07T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5907?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "BREAK AND ENTER",
-          "showtimes": [
-            "2026-12-07T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5908?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "BRAVE NEW YORK",
-          "showtimes": [
-            "2026-12-07T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5909?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "CINEXPÉRIMENTAUX: A MEETING WITH ABIGAIL CHILD",
           "showtimes": [
@@ -160,6 +138,7 @@
           "showtimes": [
             "2026-12-07T10:40:00-05:00",
             "2026-12-07T14:25:00-05:00",
+            "2026-12-08T10:40:00-05:00",
             "2026-12-08T14:25:00-05:00"
           ],
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591745~8722a542-64c1-4c0b-af02-c3e8a239d769& "
@@ -304,18 +283,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "SUZHOU RIVER",
+          "title": "MEMBERS ONLY: FILIPIÑANA",
           "showtimes": [
-            "2026-12-07T16:30:00-05:00"
+            "2026-12-07T18:30:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31661"
-        },
-        {
-          "title": "SIBYL",
-          "showtimes": [
-            "2026-12-07T16:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31656"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31663"
         },
         {
           "title": "ANA AND THE WOLVES",
@@ -348,8 +320,6 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-07T12:05:00-05:00",
-            "2026-12-07T16:10:00-05:00",
             "2026-12-07T20:00:00-05:00",
             "2026-12-08T13:00:00-05:00",
             "2026-12-08T16:10:00-05:00",
@@ -360,7 +330,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-07T14:10:00-05:00",
             "2026-12-07T17:10:00-05:00",
             "2026-12-08T15:10:00-05:00"
           ],
@@ -369,8 +338,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-07T12:10:00-05:00",
-            "2026-12-07T14:20:00-05:00",
             "2026-12-07T20:05:00-05:00",
             "2026-12-08T12:10:00-05:00",
             "2026-12-08T14:10:00-05:00",
@@ -381,9 +348,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-07T12:00:00-05:00",
-            "2026-12-07T14:00:00-05:00",
-            "2026-12-07T16:00:00-05:00",
             "2026-12-07T18:00:00-05:00",
             "2026-12-08T12:00:00-05:00",
             "2026-12-08T14:00:00-05:00",
@@ -395,7 +359,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-07T11:55:00-05:00",
             "2026-12-07T15:20:00-05:00",
             "2026-12-07T18:45:00-05:00",
             "2026-12-08T11:55:00-05:00",
@@ -419,18 +382,20 @@
       "status": "ok",
       "films": [
         {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-08T12:00:00-05:00",
+            "2026-12-08T15:15:00-05:00",
+            "2026-12-08T22:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3363/seats"
+        },
+        {
           "title": "Ink",
           "showtimes": [
             "2026-12-08T19:00:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3297/seats"
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-08T22:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3352/seats"
         }
       ]
     },
