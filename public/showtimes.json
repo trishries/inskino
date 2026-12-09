@@ -1,39 +1,11 @@
 {
-  "lastUpdated": "2026-12-08T17:09:03-05:00",
+  "lastUpdated": "2026-12-08T20:14:18-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "CINEXPÉRIMENTAUX: A MEETING WITH ABIGAIL CHILD",
-          "showtimes": [
-            "2026-12-08T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5911?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "URBAN VIDEO PROJECT",
-          "showtimes": [
-            "2026-12-08T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5912?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "PRECIPICE",
-          "showtimes": [
-            "2026-12-08T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5913?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "SUBWAY CITY",
-          "showtimes": [
-            "2026-12-08T21:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5914?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "NYC BUSINESSES",
           "showtimes": [
@@ -63,6 +35,16 @@
       "url": "https://www.ifccenter.com",
       "status": "ok",
       "films": [
+        {
+          "title": "THE DEVILS",
+          "showtimes": [
+            "2026-12-08T11:00:00-05:00",
+            "2026-12-08T15:50:00-05:00",
+            "2026-12-08T20:50:00-05:00",
+            "2026-12-09T20:50:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591768~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
         {
           "title": "A FOX UNDER A PINK MOON",
           "showtimes": [
@@ -340,21 +322,11 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-08T16:10:00-05:00",
             "2026-12-08T20:00:00-05:00",
             "2026-12-09T12:05:00-05:00",
             "2026-12-09T13:45:00-05:00",
             "2026-12-09T15:55:00-05:00",
             "2026-12-09T20:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
-        },
-        {
-          "title": "FJORD",
-          "showtimes": [
-            "2026-12-08T15:10:00-05:00",
-            "2026-12-09T16:15:00-05:00",
-            "2026-12-09T19:15:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
         },
@@ -371,7 +343,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-08T16:00:00-05:00",
             "2026-12-08T18:00:00-05:00",
             "2026-12-09T12:00:00-05:00",
             "2026-12-09T14:00:00-05:00",
@@ -391,13 +362,20 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-08T15:20:00-05:00",
             "2026-12-08T18:45:00-05:00",
             "2026-12-09T11:55:00-05:00",
             "2026-12-09T15:20:00-05:00",
             "2026-12-09T18:45:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
+        },
+        {
+          "title": "FJORD",
+          "showtimes": [
+            "2026-12-09T16:15:00-05:00",
+            "2026-12-09T19:15:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
         }
       ]
     },
@@ -406,13 +384,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Ink",
-          "showtimes": [
-            "2026-12-08T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3297/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
