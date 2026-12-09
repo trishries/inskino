@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-08T20:14:18-05:00",
+  "lastUpdated": "2026-12-08T22:59:50-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -322,52 +322,12 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-08T20:00:00-05:00",
             "2026-12-09T12:05:00-05:00",
             "2026-12-09T13:45:00-05:00",
             "2026-12-09T15:55:00-05:00",
             "2026-12-09T20:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
-        },
-        {
-          "title": "IN WAVES",
-          "showtimes": [
-            "2026-12-08T18:05:00-05:00",
-            "2026-12-09T11:50:00-05:00",
-            "2026-12-09T14:15:00-05:00",
-            "2026-12-09T18:05:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
-        },
-        {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-08T18:00:00-05:00",
-            "2026-12-09T12:00:00-05:00",
-            "2026-12-09T14:00:00-05:00",
-            "2026-12-09T16:00:00-05:00",
-            "2026-12-09T18:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
-        },
-        {
-          "title": "LAST TANGO IN PARIS",
-          "showtimes": [
-            "2026-12-08T19:50:00-05:00",
-            "2026-12-09T19:50:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
-        },
-        {
-          "title": "YOU CAN SEE EVERYTHING",
-          "showtimes": [
-            "2026-12-08T18:45:00-05:00",
-            "2026-12-09T11:55:00-05:00",
-            "2026-12-09T15:20:00-05:00",
-            "2026-12-09T18:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-08"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
         },
         {
           "title": "FJORD",
@@ -376,22 +336,49 @@
             "2026-12-09T19:15:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+        },
+        {
+          "title": "IN WAVES",
+          "showtimes": [
+            "2026-12-09T11:50:00-05:00",
+            "2026-12-09T14:15:00-05:00",
+            "2026-12-09T18:05:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-09T12:00:00-05:00",
+            "2026-12-09T14:00:00-05:00",
+            "2026-12-09T16:00:00-05:00",
+            "2026-12-09T18:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+        },
+        {
+          "title": "LAST TANGO IN PARIS",
+          "showtimes": [
+            "2026-12-09T19:50:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+        },
+        {
+          "title": "YOU CAN SEE EVERYTHING",
+          "showtimes": [
+            "2026-12-09T11:55:00-05:00",
+            "2026-12-09T15:20:00-05:00",
+            "2026-12-09T18:45:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
         }
       ]
     },
     {
       "name": "Paris Theater",
       "url": "https://www.paristheaternyc.com",
-      "status": "ok",
-      "films": [
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-08T22:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3352/seats"
-        }
-      ]
+      "status": "empty",
+      "films": []
     },
     {
       "name": "Cherry Lane Theatre",
