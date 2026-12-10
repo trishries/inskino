@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T20:11:30-05:00",
+  "lastUpdated": "2026-12-10T24:35:46-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -33,6 +33,34 @@
             "2026-12-10T20:45:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5923?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "A DIFFERENT IMAGE",
+          "showtimes": [
+            "2026-12-11T18:30:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5924?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "THIRD AVENUE: ONLY THE STRONG SURVIVE",
+          "showtimes": [
+            "2026-12-11T18:45:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5925?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "SIMPLY JOHANNE",
+          "showtimes": [
+            "2026-12-11T20:45:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5926?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "NEW YORKERS + BEFORE THE FIRST WORD",
+          "showtimes": [
+            "2026-12-11T21:00:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5927?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         }
       ]
     },
@@ -44,124 +72,68 @@
         {
           "title": "THE DEVILS",
           "showtimes": [
-            "2026-12-09T20:50:00-05:00",
             "2026-12-10T15:50:00-05:00",
-            "2026-12-10T20:50:00-05:00"
+            "2026-12-10T20:50:00-05:00",
+            "2026-12-11T15:30:00-05:00",
+            "2026-12-11T21:40:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591805~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591866~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "A FOX UNDER A PINK MOON",
           "showtimes": [
-            "2026-12-09T11:40:00-05:00",
             "2026-12-10T12:35:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591790~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591859~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HISTORY OF CONCRETE",
           "showtimes": [
-            "2026-12-09T13:45:00-05:00",
-            "2026-12-09T21:20:00-05:00",
             "2026-12-10T13:45:00-05:00",
             "2026-12-10T19:15:00-05:00",
-            "2026-12-10T21:20:00-05:00"
+            "2026-12-10T21:20:00-05:00",
+            "2026-12-11T15:10:00-05:00",
+            "2026-12-11T20:35:00-05:00",
+            "2026-12-11T21:45:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591797~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591868~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HOST",
           "showtimes": [
-            "2026-12-09T16:15:00-05:00",
             "2026-12-10T16:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591796~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591872~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "IT'S A WONDERFUL LIFE",
           "showtimes": [
-            "2026-12-09T10:35:00-05:00",
-            "2026-12-09T13:20:00-05:00",
-            "2026-12-09T16:10:00-05:00",
-            "2026-12-09T19:00:00-05:00",
-            "2026-12-09T21:45:00-05:00",
             "2026-12-10T10:35:00-05:00",
             "2026-12-10T13:20:00-05:00",
             "2026-12-10T16:10:00-05:00",
             "2026-12-10T19:00:00-05:00",
-            "2026-12-10T21:45:00-05:00"
+            "2026-12-10T21:45:00-05:00",
+            "2026-12-11T13:15:00-05:00",
+            "2026-12-11T16:00:00-05:00",
+            "2026-12-11T18:45:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591789~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591860~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "JOSEPHINE",
           "showtimes": [
-            "2026-12-09T16:20:00-05:00",
-            "2026-12-09T21:05:00-05:00",
             "2026-12-10T16:20:00-05:00",
-            "2026-12-10T21:25:00-05:00"
+            "2026-12-10T21:25:00-05:00",
+            "2026-12-11T16:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591799~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591863~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "LET'S KEEP THIS CONVERSATION TO A MINIMUM",
           "showtimes": [
-            "2026-12-09T10:45:00-05:00",
-            "2026-12-09T17:45:00-05:00",
             "2026-12-10T10:45:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588806~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "MOUSE (OPEN CAPTIONING)",
-          "showtimes": [
-            "2026-12-09T16:05:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592085~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "NAZA",
-          "showtimes": [
-            "2026-12-09T14:25:00-05:00",
-            "2026-12-09T19:05:00-05:00",
-            "2026-12-10T14:25:00-05:00",
-            "2026-12-10T19:05:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591795~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "NUISANCE BEAR",
-          "showtimes": [
-            "2026-12-09T11:30:00-05:00",
-            "2026-12-09T13:20:00-05:00",
-            "2026-12-09T18:30:00-05:00",
-            "2026-12-09T21:35:00-05:00",
-            "2026-12-10T11:30:00-05:00",
-            "2026-12-10T14:05:00-05:00",
-            "2026-12-10T18:30:00-05:00",
-            "2026-12-10T21:35:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591793~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "POSSIBLE LOVE",
-          "showtimes": [
-            "2026-12-09T11:15:00-05:00",
-            "2026-12-10T11:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591791~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "UNION TOWN",
-          "showtimes": [
-            "2026-12-09T11:10:00-05:00",
-            "2026-12-09T13:35:00-05:00",
-            "2026-12-09T18:40:00-05:00",
-            "2026-12-10T11:10:00-05:00",
-            "2026-12-10T13:35:00-05:00",
-            "2026-12-10T18:40:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592069~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=588807~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "MOUSE",
@@ -169,6 +141,110 @@
             "2026-12-10T16:05:00-05:00"
           ],
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592081~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "NAZA",
+          "showtimes": [
+            "2026-12-10T14:25:00-05:00",
+            "2026-12-10T19:05:00-05:00",
+            "2026-12-11T17:35:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591864~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "NUISANCE BEAR",
+          "showtimes": [
+            "2026-12-10T11:30:00-05:00",
+            "2026-12-10T14:05:00-05:00",
+            "2026-12-10T18:30:00-05:00",
+            "2026-12-10T21:35:00-05:00",
+            "2026-12-11T14:50:00-05:00",
+            "2026-12-11T19:35:00-05:00",
+            "2026-12-11T21:40:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591812~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "POSSIBLE LOVE",
+          "showtimes": [
+            "2026-12-10T11:15:00-05:00",
+            "2026-12-11T11:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=591865~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "UNION TOWN",
+          "showtimes": [
+            "2026-12-10T11:10:00-05:00",
+            "2026-12-10T13:35:00-05:00",
+            "2026-12-10T18:40:00-05:00",
+            "2026-12-11T10:45:00-05:00",
+            "2026-12-11T13:00:00-05:00",
+            "2026-12-11T18:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592072~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "BLACK CHRISTMAS",
+          "showtimes": [
+            "2026-12-11T23:55:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592557~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "THE HOLY MOUNTAIN",
+          "showtimes": [
+            "2026-12-11T23:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592559~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "JEAN-MICHEL BASQUIAT",
+          "showtimes": [
+            "2026-12-11T10:35:00-05:00",
+            "2026-12-11T12:50:00-05:00",
+            "2026-12-11T19:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592542~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "THE MUPPET CHRISTMAS CAROL",
+          "showtimes": [
+            "2026-12-11T13:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593248~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "ROSE",
+          "showtimes": [
+            "2026-12-11T11:00:00-05:00",
+            "2026-12-11T14:30:00-05:00",
+            "2026-12-11T16:50:00-05:00",
+            "2026-12-11T19:15:00-05:00",
+            "2026-12-11T21:35:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592543~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "SORCERER",
+          "showtimes": [
+            "2026-12-11T23:45:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592754~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "THE TEXAS CHAINSAW MASSACRE",
+          "showtimes": [
+            "2026-12-11T23:40:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592562~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "TOKYO GODFATHERS",
+          "showtimes": [
+            "2026-12-11T23:59:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=592561~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -180,88 +256,48 @@
         {
           "title": "THE FRIEND'S HOUSE IS HERE",
           "showtimes": [
-            "2026-12-09T13:00:00-05:00",
-            "2026-12-09T15:15:00-05:00",
-            "2026-12-09T17:30:00-05:00",
             "2026-12-10T13:00:00-05:00",
             "2026-12-10T15:15:00-05:00",
             "2026-12-10T17:30:00-05:00",
-            "2026-12-10T19:45:00-05:00"
+            "2026-12-10T19:45:00-05:00",
+            "2026-12-11T13:00:00-05:00",
+            "2026-12-11T15:15:00-05:00",
+            "2026-12-11T17:30:00-05:00",
+            "2026-12-11T19:45:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/the-friends-house-is-here"
         },
         {
           "title": "ALL OF A SUDDEN",
           "showtimes": [
-            "2026-12-09T12:15:00-05:00",
-            "2026-12-09T14:30:00-05:00",
-            "2026-12-09T18:30:00-05:00",
             "2026-12-10T12:15:00-05:00",
             "2026-12-10T14:30:00-05:00",
-            "2026-12-10T18:30:00-05:00"
+            "2026-12-10T18:30:00-05:00",
+            "2026-12-11T12:15:00-05:00",
+            "2026-12-11T14:30:00-05:00",
+            "2026-12-11T18:30:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/all-of-a-sudden"
         },
         {
           "title": "FATHERLAND",
           "showtimes": [
-            "2026-12-09T16:10:00-05:00",
             "2026-12-10T16:10:00-05:00",
-            "2026-12-10T20:15:00-05:00"
+            "2026-12-10T20:15:00-05:00",
+            "2026-12-11T16:10:00-05:00",
+            "2026-12-11T20:15:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/fatherland"
         },
         {
           "title": "ONCE UPON A TIME IN HARLEM",
           "showtimes": [
-            "2026-12-09T12:20:00-05:00",
             "2026-12-10T12:20:00-05:00",
-            "2026-12-10T18:00:00-05:00"
+            "2026-12-10T18:00:00-05:00",
+            "2026-12-11T12:20:00-05:00",
+            "2026-12-11T18:00:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/once-upon-a-time-in-harlem"
-        },
-        {
-          "title": "VOYAGE TO ITALY",
-          "showtimes": [
-            "2026-12-09T12:15:00-05:00",
-            "2026-12-10T21:20:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/voyage-to-italy-rossellini-120-rossellini-120"
-        },
-        {
-          "title": "VIVA ITALIA!",
-          "showtimes": [
-            "2026-12-09T14:25:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/viva-italia-rossellini-120-rossellini-120"
-        },
-        {
-          "title": "GERMANY, YEAR ZERO",
-          "showtimes": [
-            "2026-12-09T16:40:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/germany-year-zero-rossellini-120"
-        },
-        {
-          "title": "FEAR",
-          "showtimes": [
-            "2026-12-09T18:25:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/fear-rossellini-120"
-        },
-        {
-          "title": "ANNO UNO",
-          "showtimes": [
-            "2026-12-09T20:20:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/anno-uno-rossellini-120"
-        },
-        {
-          "title": "DOG STAR MAN",
-          "showtimes": [
-            "2026-12-09T20:00:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/dog-star-man"
         },
         {
           "title": "THE FLOWERS OF ST. FRANCIS",
@@ -290,6 +326,23 @@
             "2026-12-10T19:10:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/rome-open-city-rossellini-120"
+        },
+        {
+          "title": "VOYAGE TO ITALY",
+          "showtimes": [
+            "2026-12-10T21:20:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/voyage-to-italy-rossellini-120-rossellini-120"
+        },
+        {
+          "title": "L'INNOCENTE",
+          "showtimes": [
+            "2026-12-11T12:20:00-05:00",
+            "2026-12-11T15:00:00-05:00",
+            "2026-12-11T17:40:00-05:00",
+            "2026-12-11T20:20:00-05:00"
+          ],
+          "ticketUrl": "https://my.filmforum.org/events/linnocente"
         }
       ]
     },
@@ -298,41 +351,6 @@
       "url": "https://metrograph.com",
       "status": "ok",
       "films": [
-        {
-          "title": "AUTUMN SONATA",
-          "showtimes": [
-            "2026-12-09T19:25:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31599"
-        },
-        {
-          "title": "TICKETS",
-          "showtimes": [
-            "2026-12-09T19:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31601"
-        },
-        {
-          "title": "TAXI DRIVER",
-          "showtimes": [
-            "2026-12-09T21:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31600"
-        },
-        {
-          "title": "SLITHER",
-          "showtimes": [
-            "2026-12-09T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31602"
-        },
-        {
-          "title": "WALLACE & GROMIT: THE CLASSIC SHORTS",
-          "showtimes": [
-            "2026-12-10T15:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31603"
-        },
         {
           "title": "SECRETS & LIES",
           "showtimes": [
@@ -381,6 +399,55 @@
             "2026-12-10T22:15:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31607"
+        },
+        {
+          "title": "STALKER",
+          "showtimes": [
+            "2026-12-11T14:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31508"
+        },
+        {
+          "title": "AFTERNOONS OF SOLITUDE",
+          "showtimes": [
+            "2026-12-11T14:30:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31515"
+        },
+        {
+          "title": "KEANE",
+          "showtimes": [
+            "2026-12-11T17:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31514"
+        },
+        {
+          "title": "REX: A DINOSAUR'S STORY",
+          "showtimes": [
+            "2026-12-11T17:15:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31509"
+        },
+        {
+          "title": "NOCTURAMA",
+          "showtimes": [
+            "2026-12-11T19:45:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31513"
+        },
+        {
+          "title": "SCARFACE [35MM]",
+          "showtimes": [
+            "2026-12-11T22:15:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31511"
+        },
+        {
+          "title": "THE MATRIX REVOLUTIONS",
+          "showtimes": [
+            "2026-12-11T22:30:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31512"
         }
       ]
     },
@@ -392,60 +459,84 @@
         {
           "title": "EVERYBODY DIGS BILL EVANS",
           "showtimes": [
-            "2026-12-09T20:00:00-05:00",
             "2026-12-10T13:45:00-05:00",
             "2026-12-10T15:55:00-05:00",
             "2026-12-10T20:00:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-10"
         },
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-09T19:15:00-05:00",
             "2026-12-10T16:10:00-05:00",
-            "2026-12-10T19:10:00-05:00"
+            "2026-12-10T19:10:00-05:00",
+            "2026-12-11T15:55:00-05:00",
+            "2026-12-11T20:45:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-10"
         },
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-09T18:05:00-05:00",
             "2026-12-10T12:10:00-05:00",
             "2026-12-10T14:10:00-05:00",
             "2026-12-10T18:05:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-10"
         },
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-09T18:00:00-05:00",
             "2026-12-10T12:00:00-05:00",
             "2026-12-10T14:00:00-05:00",
             "2026-12-10T16:00:00-05:00",
-            "2026-12-10T18:00:00-05:00"
+            "2026-12-10T18:00:00-05:00",
+            "2026-12-11T11:55:00-05:00",
+            "2026-12-11T13:55:00-05:00",
+            "2026-12-11T16:55:00-05:00",
+            "2026-12-11T18:45:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-10"
         },
         {
           "title": "LAST TANGO IN PARIS",
           "showtimes": [
-            "2026-12-09T19:50:00-05:00",
             "2026-12-10T19:50:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-10"
         },
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-09T18:45:00-05:00",
             "2026-12-10T11:55:00-05:00",
             "2026-12-10T15:20:00-05:00",
-            "2026-12-10T18:45:00-05:00"
+            "2026-12-10T18:45:00-05:00",
+            "2026-12-11T13:15:00-05:00",
+            "2026-12-11T16:45:00-05:00",
+            "2026-12-11T20:15:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-09"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-10"
+        },
+        {
+          "title": "BUNKER",
+          "showtimes": [
+            "2026-12-11T12:05:00-05:00",
+            "2026-12-11T14:30:00-05:00",
+            "2026-12-11T18:55:00-05:00",
+            "2026-12-11T21:20:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-11"
+        },
+        {
+          "title": "STRAIGHT CIRCLE",
+          "showtimes": [
+            "2026-12-11T12:00:00-05:00",
+            "2026-12-11T14:15:00-05:00",
+            "2026-12-11T16:35:00-05:00",
+            "2026-12-11T19:00:00-05:00",
+            "2026-12-11T21:30:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-11"
         }
       ]
     },
@@ -466,7 +557,12 @@
           "title": "Ink",
           "showtimes": [
             "2026-12-10T19:00:00-05:00",
-            "2026-12-10T22:25:00-05:00"
+            "2026-12-10T22:25:00-05:00",
+            "2026-12-11T10:10:00-05:00",
+            "2026-12-11T13:00:00-05:00",
+            "2026-12-11T16:00:00-05:00",
+            "2026-12-11T19:00:00-05:00",
+            "2026-12-11T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3298/seats"
         }
