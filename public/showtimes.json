@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T05:59:56-05:00",
+  "lastUpdated": "2026-12-10T15:46:10-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -352,6 +352,13 @@
       "status": "ok",
       "films": [
         {
+          "title": "WALLACE & GROMIT: THE CLASSIC SHORTS",
+          "showtimes": [
+            "2026-12-10T15:30:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31603"
+        },
+        {
           "title": "SECRETS & LIES",
           "showtimes": [
             "2026-12-10T16:00:00-05:00"
@@ -478,7 +485,6 @@
         {
           "title": "IN WAVES",
           "showtimes": [
-            "2026-12-10T12:10:00-05:00",
             "2026-12-10T14:10:00-05:00",
             "2026-12-10T18:05:00-05:00"
           ],
@@ -487,7 +493,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-10T12:00:00-05:00",
             "2026-12-10T14:00:00-05:00",
             "2026-12-10T16:00:00-05:00",
             "2026-12-10T18:00:00-05:00",
@@ -508,7 +513,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-10T11:55:00-05:00",
             "2026-12-10T15:20:00-05:00",
             "2026-12-10T18:45:00-05:00",
             "2026-12-11T13:15:00-05:00",
@@ -545,14 +549,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-10T12:00:00-05:00",
-            "2026-12-10T15:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3365/seats"
-        },
         {
           "title": "Ink",
           "showtimes": [
