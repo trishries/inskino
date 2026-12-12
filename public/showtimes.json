@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T07:05:30-05:00",
+  "lastUpdated": "2026-12-12T15:38:45-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -326,34 +326,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "JURASSIC PARK",
-          "showtimes": [
-            "2026-12-12T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31516"
-        },
-        {
-          "title": "THE POWER OF KANGWON PROVINCE",
-          "showtimes": [
-            "2026-12-12T11:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31517"
-        },
-        {
-          "title": "REX: A DINOSAUR'S STORY",
-          "showtimes": [
-            "2026-12-12T13:35:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31521"
-        },
-        {
-          "title": "THE STRANGER",
-          "showtimes": [
-            "2026-12-12T15:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31522"
-        },
-        {
           "title": "ANDREW NORMAN WILSON: SOUND WORKS",
           "showtimes": [
             "2026-12-12T18:45:00-05:00"
@@ -523,16 +495,8 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Killer (2023)",
-          "showtimes": [
-            "2026-12-12T10:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3353/seats"
-        },
-        {
           "title": "Ink",
           "showtimes": [
-            "2026-12-12T13:10:00-05:00",
             "2026-12-12T16:00:00-05:00",
             "2026-12-12T19:25:00-05:00",
             "2026-12-13T13:00:00-05:00",
@@ -540,7 +504,7 @@
             "2026-12-13T19:00:00-05:00",
             "2026-12-13T21:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3305/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3306/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
