@@ -1,39 +1,11 @@
 {
-  "lastUpdated": "2026-12-11T16:53:02-05:00",
+  "lastUpdated": "2026-12-11T22:52:04-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "A DIFFERENT IMAGE",
-          "showtimes": [
-            "2026-12-11T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5924?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "THIRD AVENUE: ONLY THE STRONG SURVIVE",
-          "showtimes": [
-            "2026-12-11T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5925?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "SIMPLY JOHANNE",
-          "showtimes": [
-            "2026-12-11T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5926?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "NEW YORKERS + BEFORE THE FIRST WORD",
-          "showtimes": [
-            "2026-12-11T21:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5927?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "THE SOCIAL LIFE OF SMALL URBAN SPACES",
           "showtimes": [
@@ -313,28 +285,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "KEANE",
-          "showtimes": [
-            "2026-12-11T17:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31514"
-        },
-        {
-          "title": "REX: A DINOSAUR'S STORY",
-          "showtimes": [
-            "2026-12-11T17:15:00-05:00",
-            "2026-12-12T13:35:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31509"
-        },
-        {
-          "title": "NOCTURAMA",
-          "showtimes": [
-            "2026-12-11T19:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31513"
-        },
-        {
           "title": "SCARFACE [35MM]",
           "showtimes": [
             "2026-12-11T22:15:00-05:00"
@@ -364,18 +314,18 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31517"
         },
         {
+          "title": "REX: A DINOSAUR'S STORY",
+          "showtimes": [
+            "2026-12-12T13:35:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31521"
+        },
+        {
           "title": "THE STRANGER",
           "showtimes": [
             "2026-12-12T15:50:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31522"
-        },
-        {
-          "title": "JOLLOF FILMS PRESENTS THE PRICE OF FORGIVENESS",
-          "showtimes": [
-            "2026-12-12T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31519"
         },
         {
           "title": "ANDREW NORMAN WILSON: SOUND WORKS",
@@ -408,8 +358,6 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-11T14:30:00-05:00",
-            "2026-12-11T18:55:00-05:00",
             "2026-12-11T21:20:00-05:00",
             "2026-12-12T12:05:00-05:00",
             "2026-12-12T14:30:00-05:00",
@@ -421,7 +369,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-11T15:55:00-05:00",
             "2026-12-11T20:45:00-05:00",
             "2026-12-12T12:10:00-05:00",
             "2026-12-12T15:10:00-05:00",
@@ -430,23 +377,8 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-11"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-11T13:55:00-05:00",
-            "2026-12-11T16:55:00-05:00",
-            "2026-12-11T18:45:00-05:00",
-            "2026-12-12T11:55:00-05:00",
-            "2026-12-12T17:15:00-05:00",
-            "2026-12-12T19:15:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-11"
-        },
-        {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-11T14:15:00-05:00",
-            "2026-12-11T16:35:00-05:00",
-            "2026-12-11T19:00:00-05:00",
             "2026-12-11T21:30:00-05:00",
             "2026-12-12T12:00:00-05:00",
             "2026-12-12T14:15:00-05:00",
@@ -459,14 +391,21 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-11T13:15:00-05:00",
-            "2026-12-11T16:45:00-05:00",
             "2026-12-11T20:15:00-05:00",
             "2026-12-12T13:55:00-05:00",
             "2026-12-12T16:55:00-05:00",
             "2026-12-12T20:15:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-11"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-12T11:55:00-05:00",
+            "2026-12-12T17:15:00-05:00",
+            "2026-12-12T19:15:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-12"
         }
       ]
     },
@@ -476,22 +415,20 @@
       "status": "ok",
       "films": [
         {
-          "title": "Ink",
-          "showtimes": [
-            "2026-12-11T19:00:00-05:00",
-            "2026-12-11T21:55:00-05:00",
-            "2026-12-12T13:10:00-05:00",
-            "2026-12-12T16:00:00-05:00",
-            "2026-12-12T19:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3303/seats"
-        },
-        {
           "title": "The Killer (2023)",
           "showtimes": [
             "2026-12-12T10:15:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3353/seats"
+        },
+        {
+          "title": "Ink",
+          "showtimes": [
+            "2026-12-12T13:10:00-05:00",
+            "2026-12-12T16:00:00-05:00",
+            "2026-12-12T19:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3305/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
