@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-12T05:00:00-05:00",
+  "lastUpdated": "2026-12-12T07:05:30-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -331,6 +331,13 @@
             "2026-12-12T11:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31516"
+        },
+        {
+          "title": "THE POWER OF KANGWON PROVINCE",
+          "showtimes": [
+            "2026-12-12T11:45:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31517"
         },
         {
           "title": "REX: A DINOSAUR'S STORY",
