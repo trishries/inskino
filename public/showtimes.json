@@ -1,18 +1,11 @@
 {
-  "lastUpdated": "2026-12-13T04:52:45-05:00",
+  "lastUpdated": "2026-12-13T14:51:43-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EYEWORKS EXPERIMENTAL ANIMATION: CHRIS SULLIVAN",
-          "showtimes": [
-            "2026-12-13T14:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5933?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "EYEWORKS EXPERIMENTAL ANIMATION: PGM 1",
           "showtimes": [
@@ -282,34 +275,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "REX: A DINOSAUR'S STORY [EASY READER VERSION]",
-          "showtimes": [
-            "2026-12-13T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31530"
-        },
-        {
-          "title": "7 WOMEN",
-          "showtimes": [
-            "2026-12-13T12:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31532"
-        },
-        {
-          "title": "UNSTOPPABLE + THE LONEDALE OPERATOR",
-          "showtimes": [
-            "2026-12-13T13:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31540"
-        },
-        {
-          "title": "AFTERNOONS OF SOLITUDE",
-          "showtimes": [
-            "2026-12-13T13:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31533"
-        },
-        {
           "title": "ASC PRESENTS: DEATH TO SMOOCHY",
           "showtimes": [
             "2026-12-13T15:40:00-05:00"
@@ -324,11 +289,11 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31534"
         },
         {
-          "title": "SCARFACE [35MM]",
+          "title": "THE EMPTY MAN",
           "showtimes": [
-            "2026-12-13T18:30:00-05:00"
+            "2026-12-13T19:00:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31538"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31535"
         },
         {
           "title": "CALAMITY",
@@ -470,21 +435,13 @@
       "status": "ok",
       "films": [
         {
-          "title": "Happy as Lazzaro",
-          "showtimes": [
-            "2026-12-13T10:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3309/seats"
-        },
-        {
           "title": "Ink",
           "showtimes": [
-            "2026-12-13T13:00:00-05:00",
             "2026-12-13T16:00:00-05:00",
             "2026-12-13T19:00:00-05:00",
             "2026-12-13T21:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3310/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3311/seats"
         },
         {
           "title": "Ray Gunn",
@@ -498,16 +455,8 @@
     {
       "name": "Cherry Lane Theatre",
       "url": "https://cherrylanetheatre.org",
-      "status": "ok",
-      "films": [
-        {
-          "title": "SUNDAYS WITH SOFIA PRESENTS:  DIE HARD",
-          "showtimes": [
-            "2026-12-13T11:30:00-05:00"
-          ],
-          "ticketUrl": "/shows/die-hard"
-        }
-      ]
+      "status": "empty",
+      "films": []
     }
   ]
 }
