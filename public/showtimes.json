@@ -1,40 +1,11 @@
 {
-  "lastUpdated": "2026-12-13T14:51:43-05:00",
+  "lastUpdated": "2026-12-13T21:16:10-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EYEWORKS EXPERIMENTAL ANIMATION: PGM 1",
-          "showtimes": [
-            "2026-12-13T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5934?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "THE MAGICIAN",
-          "showtimes": [
-            "2026-12-13T18:00:00-05:00",
-            "2026-12-14T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5935?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "EYEWORKS EXPERIMENTAL ANIMATION PGM 2",
-          "showtimes": [
-            "2026-12-13T20:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5936?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "THE TEMPEST",
-          "showtimes": [
-            "2026-12-13T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5937?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "THE SWORD IN THE STONE",
           "showtimes": [
@@ -55,6 +26,13 @@
             "2026-12-14T20:30:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5940?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "THE MAGICIAN",
+          "showtimes": [
+            "2026-12-14T20:45:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5941?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         }
       ]
     },
@@ -275,27 +253,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "ASC PRESENTS: DEATH TO SMOOCHY",
-          "showtimes": [
-            "2026-12-13T15:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31539"
-        },
-        {
-          "title": "TAINTED HORSEPLAY",
-          "showtimes": [
-            "2026-12-13T16:20:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31534"
-        },
-        {
-          "title": "THE EMPTY MAN",
-          "showtimes": [
-            "2026-12-13T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31535"
-        },
-        {
           "title": "CALAMITY",
           "showtimes": [
             "2026-12-13T21:45:00-05:00"
@@ -369,9 +326,6 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-13T11:25:00-05:00",
-            "2026-12-13T14:30:00-05:00",
-            "2026-12-13T17:00:00-05:00",
             "2026-12-13T20:00:00-05:00",
             "2026-12-14T12:10:00-05:00",
             "2026-12-14T14:35:00-05:00",
@@ -383,7 +337,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-13T11:40:00-05:00",
             "2026-12-13T19:30:00-05:00",
             "2026-12-14T12:05:00-05:00",
             "2026-12-14T17:05:00-05:00",
@@ -394,8 +347,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-13T13:50:00-05:00",
-            "2026-12-13T15:50:00-05:00",
             "2026-12-13T17:50:00-05:00",
             "2026-12-14T15:00:00-05:00",
             "2026-12-14T18:10:00-05:00"
@@ -405,9 +356,6 @@
         {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-13T12:00:00-05:00",
-            "2026-12-13T14:20:00-05:00",
-            "2026-12-13T16:45:00-05:00",
             "2026-12-13T19:20:00-05:00",
             "2026-12-14T12:00:00-05:00",
             "2026-12-14T14:25:00-05:00",
@@ -419,8 +367,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-13T12:10:00-05:00",
-            "2026-12-13T15:35:00-05:00",
             "2026-12-13T19:00:00-05:00",
             "2026-12-14T11:40:00-05:00",
             "2026-12-14T19:00:00-05:00"
@@ -437,11 +383,9 @@
         {
           "title": "Ink",
           "showtimes": [
-            "2026-12-13T16:00:00-05:00",
-            "2026-12-13T19:00:00-05:00",
             "2026-12-13T21:55:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3311/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3313/seats"
         },
         {
           "title": "Ray Gunn",
