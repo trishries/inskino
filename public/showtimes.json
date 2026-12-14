@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T05:23:52-05:00",
+  "lastUpdated": "2026-12-14T17:22:17-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -276,18 +276,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "KAILI BLUES",
+          "title": "RASHOMON",
           "showtimes": [
-            "2026-12-14T16:00:00-05:00"
+            "2026-12-14T18:10:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31664"
-        },
-        {
-          "title": "COME BACK TO THE 5 & DIME, JIMMY DEAN, JIMMY DEAN",
-          "showtimes": [
-            "2026-12-14T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31665"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31671"
         },
         {
           "title": "BLUE + CHINESE SERIES",
@@ -377,7 +370,6 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-14T12:10:00-05:00",
             "2026-12-14T14:35:00-05:00",
             "2026-12-14T17:00:00-05:00",
             "2026-12-14T20:00:00-05:00",
@@ -391,7 +383,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-14T12:05:00-05:00",
             "2026-12-14T17:05:00-05:00",
             "2026-12-14T19:30:00-05:00",
             "2026-12-15T11:50:00-05:00",
@@ -412,7 +403,6 @@
         {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-14T12:00:00-05:00",
             "2026-12-14T14:25:00-05:00",
             "2026-12-14T16:45:00-05:00",
             "2026-12-14T20:10:00-05:00",
@@ -426,7 +416,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-14T11:40:00-05:00",
             "2026-12-14T19:00:00-05:00",
             "2026-12-15T12:30:00-05:00",
             "2026-12-15T19:00:00-05:00"
