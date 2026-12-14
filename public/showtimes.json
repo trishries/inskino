@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T24:31:10-05:00",
+  "lastUpdated": "2026-12-14T03:28:43-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -288,13 +288,6 @@
             "2026-12-14T16:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31665"
-        },
-        {
-          "title": "RASHOMON",
-          "showtimes": [
-            "2026-12-14T18:10:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31671"
         },
         {
           "title": "BLUE + CHINESE SERIES",
