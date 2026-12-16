@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T15:06:13-05:00",
+  "lastUpdated": "2026-12-16T17:33:30-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -256,21 +256,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "POETRY",
-          "showtimes": [
-            "2026-12-16T16:10:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31679"
-        },
-        {
-          "title": "REX: A DINOSAUR'S STORY",
-          "showtimes": [
-            "2026-12-16T16:30:00-05:00",
-            "2026-12-17T17:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31680"
-        },
-        {
           "title": "THE INUGAMI FAMILY",
           "showtimes": [
             "2026-12-16T18:45:00-05:00"
@@ -313,18 +298,18 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31685"
         },
         {
+          "title": "REX: A DINOSAUR'S STORY",
+          "showtimes": [
+            "2026-12-17T17:45:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31690"
+        },
+        {
           "title": "SCARFACE [35MM]",
           "showtimes": [
             "2026-12-17T18:30:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31686"
-        },
-        {
-          "title": "CHINESE ROULETTE",
-          "showtimes": [
-            "2026-12-17T20:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31689"
         },
         {
           "title": "MILLENNIUM MAMBO",
@@ -343,7 +328,6 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-16T12:00:00-05:00",
             "2026-12-16T14:45:00-05:00",
             "2026-12-16T17:15:00-05:00",
             "2026-12-16T19:45:00-05:00",
@@ -357,7 +341,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-16T11:55:00-05:00",
             "2026-12-16T15:00:00-05:00",
             "2026-12-17T11:40:00-05:00",
             "2026-12-17T16:00:00-05:00"
@@ -388,7 +371,6 @@
         {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-16T11:45:00-05:00",
             "2026-12-16T14:25:00-05:00",
             "2026-12-16T16:45:00-05:00",
             "2026-12-16T18:00:00-05:00",
@@ -402,7 +384,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-16T11:40:00-05:00",
             "2026-12-16T19:00:00-05:00",
             "2026-12-17T12:30:00-05:00",
             "2026-12-17T19:00:00-05:00"
@@ -419,7 +400,6 @@
         {
           "title": "Ink",
           "showtimes": [
-            "2026-12-16T16:00:00-05:00",
             "2026-12-16T19:00:00-05:00",
             "2026-12-16T21:55:00-05:00",
             "2026-12-17T10:10:00-05:00",
@@ -427,7 +407,7 @@
             "2026-12-17T16:00:00-05:00",
             "2026-12-17T19:00:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3326/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3327/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
