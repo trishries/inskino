@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T12:00:02-05:00",
+  "lastUpdated": "2026-12-17T14:38:24-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -345,13 +345,6 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31568"
         },
         {
-          "title": "IMITATION OF LIFE",
-          "showtimes": [
-            "2026-12-18T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31564"
-        },
-        {
           "title": "FANNY AND ALEXANDER (THEATRICAL VERSION)",
           "showtimes": [
             "2026-12-18T16:30:00-05:00"
@@ -441,7 +434,6 @@
         {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-17T11:25:00-05:00",
             "2026-12-17T13:35:00-05:00",
             "2026-12-17T15:45:00-05:00",
             "2026-12-17T18:00:00-05:00",
@@ -490,11 +482,10 @@
         {
           "title": "Ink",
           "showtimes": [
-            "2026-12-17T13:00:00-05:00",
             "2026-12-17T16:00:00-05:00",
             "2026-12-17T19:00:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3330/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3331/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
