@@ -1,32 +1,11 @@
 {
-  "lastUpdated": "2026-12-16T17:33:30-05:00",
+  "lastUpdated": "2026-12-16T19:43:43-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "THE TEMPEST",
-          "showtimes": [
-            "2026-12-16T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5946?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "(POSTHUMOUS) + NO TITLE",
-          "showtimes": [
-            "2026-12-16T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5947?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "THE SWORD IN THE STONE",
-          "showtimes": [
-            "2026-12-16T21:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5948?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "THE VALLEY",
           "showtimes": [
@@ -328,7 +307,6 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-16T14:45:00-05:00",
             "2026-12-16T17:15:00-05:00",
             "2026-12-16T19:45:00-05:00",
             "2026-12-17T11:30:00-05:00",
@@ -358,7 +336,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-16T14:00:00-05:00",
             "2026-12-16T16:00:00-05:00",
             "2026-12-16T17:55:00-05:00",
             "2026-12-17T05:00:00-05:00",
@@ -371,7 +348,6 @@
         {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-16T14:25:00-05:00",
             "2026-12-16T16:45:00-05:00",
             "2026-12-16T18:00:00-05:00",
             "2026-12-17T11:25:00-05:00",
@@ -400,14 +376,13 @@
         {
           "title": "Ink",
           "showtimes": [
-            "2026-12-16T19:00:00-05:00",
             "2026-12-16T21:55:00-05:00",
             "2026-12-17T10:10:00-05:00",
             "2026-12-17T13:00:00-05:00",
             "2026-12-17T16:00:00-05:00",
             "2026-12-17T19:00:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3327/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3328/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
