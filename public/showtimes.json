@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-17T14:38:24-05:00",
+  "lastUpdated": "2026-12-17T17:39:27-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -296,20 +296,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "DAUGHTERS OF THE DUST",
-          "showtimes": [
-            "2026-12-17T15:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31691"
-        },
-        {
-          "title": "SALÒ, OR THE 120 DAYS OF SODOM",
-          "showtimes": [
-            "2026-12-17T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31685"
-        },
-        {
           "title": "REX: A DINOSAUR'S STORY",
           "showtimes": [
             "2026-12-17T17:45:00-05:00"
@@ -324,13 +310,6 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31686"
         },
         {
-          "title": "MILLENNIUM MAMBO",
-          "showtimes": [
-            "2026-12-17T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31688"
-        },
-        {
           "title": "GODZILLA",
           "showtimes": [
             "2026-12-18T14:00:00-05:00"
@@ -343,6 +322,13 @@
             "2026-12-18T14:30:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31568"
+        },
+        {
+          "title": "IMITATION OF LIFE",
+          "showtimes": [
+            "2026-12-18T16:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31564"
         },
         {
           "title": "FANNY AND ALEXANDER (THEATRICAL VERSION)",
@@ -396,7 +382,6 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-17T11:30:00-05:00",
             "2026-12-17T14:35:00-05:00",
             "2026-12-17T17:00:00-05:00",
             "2026-12-17T20:00:00-05:00"
@@ -406,7 +391,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-17T11:40:00-05:00",
             "2026-12-17T16:00:00-05:00",
             "2026-12-18T15:05:00-05:00",
             "2026-12-18T18:00:00-05:00",
@@ -482,10 +466,9 @@
         {
           "title": "Ink",
           "showtimes": [
-            "2026-12-17T16:00:00-05:00",
             "2026-12-17T19:00:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3331/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3332/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
