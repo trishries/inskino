@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-16T19:43:43-05:00",
+  "lastUpdated": "2026-12-16T21:57:35-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -235,34 +235,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE INUGAMI FAMILY",
-          "showtimes": [
-            "2026-12-16T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31684"
-        },
-        {
-          "title": "JURASSIC PARK",
-          "showtimes": [
-            "2026-12-16T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31681"
-        },
-        {
-          "title": "A CLOCKWORK ORANGE",
-          "showtimes": [
-            "2026-12-16T21:35:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31682"
-        },
-        {
-          "title": "MICHAEL MANN'S MANHUNTER: THE FINAL CUT",
-          "showtimes": [
-            "2026-12-16T21:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31683"
-        },
-        {
           "title": "DAUGHTERS OF THE DUST",
           "showtimes": [
             "2026-12-17T15:30:00-05:00"
@@ -307,21 +279,11 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-16T17:15:00-05:00",
             "2026-12-16T19:45:00-05:00",
             "2026-12-17T11:30:00-05:00",
             "2026-12-17T14:35:00-05:00",
             "2026-12-17T17:00:00-05:00",
             "2026-12-17T20:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-16"
-        },
-        {
-          "title": "FJORD",
-          "showtimes": [
-            "2026-12-16T15:00:00-05:00",
-            "2026-12-17T11:40:00-05:00",
-            "2026-12-17T16:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-16"
         },
@@ -334,30 +296,6 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-16"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-16T16:00:00-05:00",
-            "2026-12-16T17:55:00-05:00",
-            "2026-12-17T05:00:00-05:00",
-            "2026-12-17T13:55:00-05:00",
-            "2026-12-17T15:55:00-05:00",
-            "2026-12-17T17:55:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-16"
-        },
-        {
-          "title": "STRAIGHT CIRCLE",
-          "showtimes": [
-            "2026-12-16T16:45:00-05:00",
-            "2026-12-16T18:00:00-05:00",
-            "2026-12-17T11:25:00-05:00",
-            "2026-12-17T13:35:00-05:00",
-            "2026-12-17T15:45:00-05:00",
-            "2026-12-17T18:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-16"
-        },
-        {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
             "2026-12-16T19:00:00-05:00",
@@ -365,6 +303,34 @@
             "2026-12-17T19:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-16"
+        },
+        {
+          "title": "FJORD",
+          "showtimes": [
+            "2026-12-17T11:40:00-05:00",
+            "2026-12-17T16:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-17"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-17T05:00:00-05:00",
+            "2026-12-17T13:55:00-05:00",
+            "2026-12-17T15:55:00-05:00",
+            "2026-12-17T17:55:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-17"
+        },
+        {
+          "title": "STRAIGHT CIRCLE",
+          "showtimes": [
+            "2026-12-17T11:25:00-05:00",
+            "2026-12-17T13:35:00-05:00",
+            "2026-12-17T15:45:00-05:00",
+            "2026-12-17T18:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-17"
         }
       ]
     },
