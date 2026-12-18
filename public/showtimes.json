@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T14:37:53-05:00",
+  "lastUpdated": "2026-12-18T17:38:10-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -314,20 +314,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE UMBRELLAS OF CHERBOURG",
-          "showtimes": [
-            "2026-12-18T14:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31568"
-        },
-        {
-          "title": "FANNY AND ALEXANDER (THEATRICAL VERSION)",
-          "showtimes": [
-            "2026-12-18T16:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31569"
-        },
-        {
           "title": "REWIND & PLAY",
           "showtimes": [
             "2026-12-18T18:30:00-05:00",
@@ -384,13 +370,6 @@
             "2026-12-19T21:45:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31580"
-        },
-        {
-          "title": "STALKER",
-          "showtimes": [
-            "2026-12-19T22:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31581"
         }
       ]
     },
@@ -421,7 +400,6 @@
         {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-18T13:00:00-05:00",
             "2026-12-18T15:00:00-05:00",
             "2026-12-18T17:00:00-05:00",
             "2026-12-18T19:00:00-05:00",
@@ -437,20 +415,11 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-18T12:55:00-05:00",
             "2026-12-18T18:10:00-05:00",
             "2026-12-18T21:00:00-05:00",
             "2026-12-19T12:55:00-05:00",
             "2026-12-19T18:10:00-05:00",
             "2026-12-19T21:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-18"
-        },
-        {
-          "title": "STRAIGHT CIRCLE",
-          "showtimes": [
-            "2026-12-18T12:50:00-05:00",
-            "2026-12-19T12:50:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-18"
         },
@@ -472,6 +441,13 @@
             "2026-12-19T21:45:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
+        },
+        {
+          "title": "STRAIGHT CIRCLE",
+          "showtimes": [
+            "2026-12-19T12:50:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
         }
       ]
     },
@@ -483,11 +459,10 @@
         {
           "title": "La Bola Negra",
           "showtimes": [
-            "2026-12-18T14:10:00-05:00",
             "2026-12-18T18:00:00-05:00",
             "2026-12-19T21:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3381/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3382/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
