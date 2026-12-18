@@ -1,18 +1,11 @@
 {
-  "lastUpdated": "2026-12-17T17:39:27-05:00",
+  "lastUpdated": "2026-12-17T20:54:45-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "THE VALLEY",
-          "showtimes": [
-            "2026-12-17T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5949?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "CYNICAL TV PGM 1: CINEMA",
           "showtimes": [
@@ -296,20 +289,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "REX: A DINOSAUR'S STORY",
-          "showtimes": [
-            "2026-12-17T17:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31690"
-        },
-        {
-          "title": "SCARFACE [35MM]",
-          "showtimes": [
-            "2026-12-17T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31686"
-        },
-        {
           "title": "GODZILLA",
           "showtimes": [
             "2026-12-18T14:00:00-05:00"
@@ -382,19 +361,7 @@
         {
           "title": "BUNKER",
           "showtimes": [
-            "2026-12-17T14:35:00-05:00",
-            "2026-12-17T17:00:00-05:00",
             "2026-12-17T20:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-17"
-        },
-        {
-          "title": "FJORD",
-          "showtimes": [
-            "2026-12-17T16:00:00-05:00",
-            "2026-12-18T15:05:00-05:00",
-            "2026-12-18T18:00:00-05:00",
-            "2026-12-18T20:55:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-17"
         },
@@ -408,8 +375,6 @@
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
           "showtimes": [
-            "2026-12-17T13:55:00-05:00",
-            "2026-12-17T15:55:00-05:00",
             "2026-12-17T17:55:00-05:00",
             "2026-12-18T15:45:00-05:00"
           ],
@@ -418,8 +383,6 @@
         {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
-            "2026-12-17T13:35:00-05:00",
-            "2026-12-17T15:45:00-05:00",
             "2026-12-17T18:00:00-05:00",
             "2026-12-18T12:50:00-05:00"
           ],
@@ -428,13 +391,21 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-17T12:30:00-05:00",
             "2026-12-17T19:00:00-05:00",
             "2026-12-18T13:40:00-05:00",
             "2026-12-18T17:05:00-05:00",
             "2026-12-18T20:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-17"
+        },
+        {
+          "title": "FJORD",
+          "showtimes": [
+            "2026-12-18T15:05:00-05:00",
+            "2026-12-18T18:00:00-05:00",
+            "2026-12-18T20:55:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-18"
         },
         {
           "title": "MAGIC HOUR",
@@ -463,13 +434,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Ink",
-          "showtimes": [
-            "2026-12-17T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3332/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
