@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-18T06:12:06-05:00",
+  "lastUpdated": "2026-12-18T11:33:23-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -328,13 +328,6 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31568"
         },
         {
-          "title": "IMITATION OF LIFE",
-          "showtimes": [
-            "2026-12-18T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31564"
-        },
-        {
           "title": "FANNY AND ALEXANDER (THEATRICAL VERSION)",
           "showtimes": [
             "2026-12-18T16:30:00-05:00"
@@ -502,14 +495,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-18T10:30:00-05:00",
-            "2026-12-19T13:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3380/seats"
-        },
-        {
           "title": "La Bola Negra",
           "showtimes": [
             "2026-12-18T14:10:00-05:00",
@@ -532,6 +517,13 @@
             "2026-12-19T11:00:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3129/seats"
+        },
+        {
+          "title": "Possible Love",
+          "showtimes": [
+            "2026-12-19T13:45:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3387/seats"
         }
       ]
     },
