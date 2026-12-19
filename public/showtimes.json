@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T10:38:48-05:00",
+  "lastUpdated": "2026-12-19T14:02:22-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -315,13 +315,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "SATURDAY AFTERNOON CARTOONS: THAT FROSTY HOLIDAY",
-          "showtimes": [
-            "2026-12-19T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31577"
-        },
-        {
           "title": "DRAMA! EXPERIMENTS! BRILLIANT FINALE!",
           "showtimes": [
             "2026-12-19T15:30:00-05:00"
@@ -504,13 +497,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Orlando",
-          "showtimes": [
-            "2026-12-19T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3129/seats"
-        },
         {
           "title": "Possible Love",
           "showtimes": [
