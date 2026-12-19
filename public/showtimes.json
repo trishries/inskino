@@ -1,18 +1,11 @@
 {
-  "lastUpdated": "2026-12-19T14:02:22-05:00",
+  "lastUpdated": "2026-12-19T16:53:10-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EC: George Landow, AKA Owen Land",
-          "showtimes": [
-            "2026-12-19T16:15:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5951?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "EC: Laurel and Hardy",
           "showtimes": [
@@ -315,13 +308,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "DRAMA! EXPERIMENTS! BRILLIANT FINALE!",
-          "showtimes": [
-            "2026-12-19T15:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31576"
-        },
-        {
           "title": "HAIL MARY PRECEDED BY THE BOOK OF MARY",
           "showtimes": [
             "2026-12-19T19:30:00-05:00"
@@ -341,6 +327,13 @@
             "2026-12-19T21:45:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31580"
+        },
+        {
+          "title": "STALKER",
+          "showtimes": [
+            "2026-12-19T22:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31581"
         },
         {
           "title": "BEAUTY AND THE BEAST",
@@ -440,7 +433,6 @@
         {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-19T12:45:00-05:00",
             "2026-12-19T14:45:00-05:00",
             "2026-12-19T17:00:00-05:00",
             "2026-12-19T19:00:00-05:00",
@@ -455,7 +447,6 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-19T12:55:00-05:00",
             "2026-12-19T18:10:00-05:00",
             "2026-12-19T21:00:00-05:00",
             "2026-12-20T13:05:00-05:00",
@@ -472,14 +463,6 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
         },
         {
-          "title": "STRAIGHT CIRCLE",
-          "showtimes": [
-            "2026-12-19T12:50:00-05:00",
-            "2026-12-20T12:55:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
-        },
-        {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
             "2026-12-19T13:40:00-05:00",
@@ -489,6 +472,13 @@
             "2026-12-20T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
+        },
+        {
+          "title": "STRAIGHT CIRCLE",
+          "showtimes": [
+            "2026-12-20T12:55:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-20"
         }
       ]
     },
@@ -497,14 +487,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-19T13:45:00-05:00",
-            "2026-12-20T17:10:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3387/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
@@ -527,6 +509,13 @@
             "2026-12-20T10:30:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3334/seats"
+        },
+        {
+          "title": "Possible Love",
+          "showtimes": [
+            "2026-12-20T17:10:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3389/seats"
         }
       ]
     },
