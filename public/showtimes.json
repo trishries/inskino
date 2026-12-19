@@ -1,32 +1,11 @@
 {
-  "lastUpdated": "2026-12-18T17:38:10-05:00",
+  "lastUpdated": "2026-12-18T20:51:07-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "CYNICAL TV PGM 1: CINEMA",
-          "showtimes": [
-            "2026-12-18T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5956?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "Narrow Rooms: TERENCE DAVIES TRILOGY",
-          "showtimes": [
-            "2026-12-18T19:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5950?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "CYNICAL TV PGM 2: (IN)HUMAN URGES",
-          "showtimes": [
-            "2026-12-18T20:45:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5957?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "EC: George Landow, AKA Owen Land",
           "showtimes": [
@@ -314,34 +293,18 @@
       "status": "ok",
       "films": [
         {
-          "title": "REWIND & PLAY",
-          "showtimes": [
-            "2026-12-18T18:30:00-05:00",
-            "2026-12-19T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31565"
-        },
-        {
-          "title": "THE DAY SHE RETURNS",
-          "showtimes": [
-            "2026-12-18T20:00:00-05:00",
-            "2026-12-19T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31570"
-        },
-        {
-          "title": "FORBIDDEN PLANET",
-          "showtimes": [
-            "2026-12-18T20:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31566"
-        },
-        {
           "title": "BATMAN RETURNS",
           "showtimes": [
             "2026-12-18T22:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31567"
+        },
+        {
+          "title": "SORCERER",
+          "showtimes": [
+            "2026-12-18T22:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31571"
         },
         {
           "title": "SATURDAY AFTERNOON CARTOONS: THAT FROSTY HOLIDAY",
@@ -358,11 +321,25 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31576"
         },
         {
+          "title": "THE DAY SHE RETURNS",
+          "showtimes": [
+            "2026-12-19T18:45:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31583"
+        },
+        {
           "title": "HAIL MARY PRECEDED BY THE BOOK OF MARY",
           "showtimes": [
             "2026-12-19T19:30:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31579"
+        },
+        {
+          "title": "REWIND & PLAY",
+          "showtimes": [
+            "2026-12-19T20:30:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31582"
         },
         {
           "title": "MAGNOLIA",
@@ -381,7 +358,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-18T15:05:00-05:00",
             "2026-12-18T18:00:00-05:00",
             "2026-12-18T20:55:00-05:00",
             "2026-12-19T15:05:00-05:00",
@@ -390,18 +366,8 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-18"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-18T15:45:00-05:00",
-            "2026-12-19T15:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-18"
-        },
-        {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-18T15:00:00-05:00",
-            "2026-12-18T17:00:00-05:00",
             "2026-12-18T19:00:00-05:00",
             "2026-12-18T21:15:00-05:00",
             "2026-12-19T12:45:00-05:00",
@@ -426,7 +392,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-18T13:40:00-05:00",
             "2026-12-18T17:05:00-05:00",
             "2026-12-18T20:30:00-05:00",
             "2026-12-19T13:40:00-05:00",
@@ -434,6 +399,13 @@
             "2026-12-19T20:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-18"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-19T15:45:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
         },
         {
           "title": "THE ROCKY HORROR PICTURE SHOW: LIVE SHADOW CAST",
@@ -457,14 +429,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "La Bola Negra",
-          "showtimes": [
-            "2026-12-18T18:00:00-05:00",
-            "2026-12-19T21:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3382/seats"
-        },
-        {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
             "2026-12-18T21:50:00-05:00",
@@ -485,6 +449,13 @@
             "2026-12-19T13:45:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3387/seats"
+        },
+        {
+          "title": "La Bola Negra",
+          "showtimes": [
+            "2026-12-19T21:15:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3386/seats"
         }
       ]
     },
