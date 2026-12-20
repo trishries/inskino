@@ -1,18 +1,11 @@
 {
-  "lastUpdated": "2026-12-20T14:12:13-05:00",
+  "lastUpdated": "2026-12-20T17:07:01-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EC: Christopher Maclaine",
-          "showtimes": [
-            "2026-12-20T16:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5958?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "MONO NO AWARE XX: REDUX PROGRAM",
           "showtimes": [
@@ -284,18 +277,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "A TALE OF THE WIND",
+          "title": "FROM RUSSIA WITH LOVE",
           "showtimes": [
-            "2026-12-20T15:15:00-05:00"
+            "2026-12-20T17:00:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31589"
-        },
-        {
-          "title": "THE DAY HE ARRIVES",
-          "showtimes": [
-            "2026-12-20T15:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31596"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31590"
         },
         {
           "title": "THE DAY SHE RETURNS",
@@ -381,7 +367,6 @@
         {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-20T13:15:00-05:00",
             "2026-12-20T15:30:00-05:00",
             "2026-12-20T17:30:00-05:00",
             "2026-12-20T19:30:00-05:00",
@@ -395,20 +380,11 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-20T13:05:00-05:00",
             "2026-12-20T16:00:00-05:00",
             "2026-12-20T19:00:00-05:00",
             "2026-12-21T13:20:00-05:00",
             "2026-12-21T16:10:00-05:00",
             "2026-12-21T19:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-20"
-        },
-        {
-          "title": "STRAIGHT CIRCLE",
-          "showtimes": [
-            "2026-12-20T12:55:00-05:00",
-            "2026-12-21T13:40:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-20"
         },
@@ -426,6 +402,13 @@
           "title": "A CLOCKWORK ORANGE",
           "showtimes": [
             "2026-12-21T19:10:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
+        },
+        {
+          "title": "STRAIGHT CIRCLE",
+          "showtimes": [
+            "2026-12-21T13:40:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
         }
