@@ -1,40 +1,11 @@
 {
-  "lastUpdated": "2026-12-19T16:53:10-05:00",
+  "lastUpdated": "2026-12-19T20:38:19-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "EC: Laurel and Hardy",
-          "showtimes": [
-            "2026-12-19T18:15:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5952?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "CYNICAL TV PGM 3: CRIMINAL (DIS)ORGANIZATION",
-          "showtimes": [
-            "2026-12-19T18:30:00-05:00",
-            "2026-12-20T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5953?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "EC: Léger&Murphy / Picabia&Clair / Man Ray&Duchamp",
-          "showtimes": [
-            "2026-12-19T20:15:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5954?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "CYNICAL TV PGM 4: WITH(OUT) FREEDOM",
-          "showtimes": [
-            "2026-12-19T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5955?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "EC: Christopher Maclaine",
           "showtimes": [
@@ -55,6 +26,13 @@
             "2026-12-20T18:30:00-05:00"
           ],
           "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5960?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
+        },
+        {
+          "title": "CYNICAL TV PGM 3: CRIMINAL (DIS)ORGANIZATION",
+          "showtimes": [
+            "2026-12-20T20:30:00-05:00"
+          ],
+          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5961?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
         }
       ]
     },
@@ -308,32 +286,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "HAIL MARY PRECEDED BY THE BOOK OF MARY",
-          "showtimes": [
-            "2026-12-19T19:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31579"
-        },
-        {
           "title": "REWIND & PLAY",
           "showtimes": [
             "2026-12-19T20:30:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31582"
-        },
-        {
-          "title": "MAGNOLIA",
-          "showtimes": [
-            "2026-12-19T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31580"
-        },
-        {
-          "title": "STALKER",
-          "showtimes": [
-            "2026-12-19T22:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31581"
         },
         {
           "title": "BEAUTY AND THE BEAST",
@@ -385,6 +342,13 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31595"
         },
         {
+          "title": "GODZILLA",
+          "showtimes": [
+            "2026-12-20T19:20:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31591"
+        },
+        {
           "title": "EMPATHY AND DISASTER",
           "showtimes": [
             "2026-12-20T19:45:00-05:00"
@@ -415,7 +379,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-19T15:05:00-05:00",
             "2026-12-19T18:00:00-05:00",
             "2026-12-20T13:25:00-05:00",
             "2026-12-20T18:45:00-05:00"
@@ -423,18 +386,8 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-19T15:45:00-05:00",
-            "2026-12-20T16:20:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
-        },
-        {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-19T14:45:00-05:00",
-            "2026-12-19T17:00:00-05:00",
             "2026-12-19T19:00:00-05:00",
             "2026-12-19T21:15:00-05:00",
             "2026-12-20T13:15:00-05:00",
@@ -465,13 +418,19 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-19T13:40:00-05:00",
             "2026-12-19T17:05:00-05:00",
             "2026-12-19T20:30:00-05:00",
             "2026-12-20T15:10:00-05:00",
             "2026-12-20T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-19"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-20T16:20:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-20"
         },
         {
           "title": "STRAIGHT CIRCLE",
@@ -488,14 +447,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-19T17:40:00-05:00",
-            "2026-12-20T13:35:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3385/seats"
-        },
-        {
           "title": "La Bola Negra",
           "showtimes": [
             "2026-12-19T21:15:00-05:00",
@@ -509,6 +460,13 @@
             "2026-12-20T10:30:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3334/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-20T13:35:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3388/seats"
         },
         {
           "title": "Possible Love",
