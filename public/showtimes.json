@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T10:54:27-05:00",
+  "lastUpdated": "2026-12-20T14:12:13-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -284,34 +284,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "BEAUTY AND THE BEAST",
-          "showtimes": [
-            "2026-12-20T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31585"
-        },
-        {
-          "title": "JOURNEY TO THE BEGINNING OF TIME",
-          "showtimes": [
-            "2026-12-20T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31586"
-        },
-        {
-          "title": "GERTRUD",
-          "showtimes": [
-            "2026-12-20T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31588"
-        },
-        {
-          "title": "THE LOST WORLD",
-          "showtimes": [
-            "2026-12-20T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31587"
-        },
-        {
           "title": "A TALE OF THE WIND",
           "showtimes": [
             "2026-12-20T15:15:00-05:00"
@@ -465,21 +437,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Childhood of a Leader",
-          "showtimes": [
-            "2026-12-20T10:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3334/seats"
-        },
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-20T13:35:00-05:00",
-            "2026-12-21T11:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3388/seats"
-        },
-        {
           "title": "Possible Love",
           "showtimes": [
             "2026-12-20T17:10:00-05:00",
@@ -494,6 +451,13 @@
             "2026-12-21T18:30:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3390/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-21T11:15:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3391/seats"
         },
         {
           "title": "Ray Gunn",
