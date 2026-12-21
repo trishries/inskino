@@ -1,32 +1,11 @@
 {
-  "lastUpdated": "2026-12-20T17:07:01-05:00",
+  "lastUpdated": "2026-12-20T20:46:55-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
       "url": "https://anthologyfilmarchives.org",
       "status": "ok",
       "films": [
-        {
-          "title": "MONO NO AWARE XX: REDUX PROGRAM",
-          "showtimes": [
-            "2026-12-20T18:00:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5959?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "CYNICAL TV PGM 2: (IN)HUMAN URGES",
-          "showtimes": [
-            "2026-12-20T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5960?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
-        {
-          "title": "CYNICAL TV PGM 3: CRIMINAL (DIS)ORGANIZATION",
-          "showtimes": [
-            "2026-12-20T20:30:00-05:00"
-          ],
-          "ticketUrl": "https://ticketing.uswest.veezi.com/purchase/5961?siteToken=bsrxtagjxmgh2qy0b6p646xdcr"
-        },
         {
           "title": "CYNICAL TV PGM 4: WITH(OUT) FREEDOM",
           "showtimes": [
@@ -277,33 +256,18 @@
       "status": "ok",
       "films": [
         {
-          "title": "FROM RUSSIA WITH LOVE",
-          "showtimes": [
-            "2026-12-20T17:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31590"
-        },
-        {
-          "title": "THE DAY SHE RETURNS",
-          "showtimes": [
-            "2026-12-20T17:30:00-05:00",
-            "2026-12-21T18:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31595"
-        },
-        {
-          "title": "EMPATHY AND DISASTER",
-          "showtimes": [
-            "2026-12-20T19:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31594"
-        },
-        {
           "title": "SORCERER",
           "showtimes": [
             "2026-12-20T21:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31593"
+        },
+        {
+          "title": "KING KONG",
+          "showtimes": [
+            "2026-12-20T21:20:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31592"
         },
         {
           "title": "POETRY",
@@ -318,6 +282,13 @@
             "2026-12-21T16:15:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31766"
+        },
+        {
+          "title": "THE DAY SHE RETURNS",
+          "showtimes": [
+            "2026-12-21T18:15:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31770"
         },
         {
           "title": "SALÒ, OR THE 120 DAYS OF SODOM",
@@ -350,25 +321,14 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-20T13:25:00-05:00",
             "2026-12-20T18:45:00-05:00",
             "2026-12-21T15:35:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-20"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-20T16:20:00-05:00",
-            "2026-12-21T13:30:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-20"
-        },
-        {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-20T15:30:00-05:00",
-            "2026-12-20T17:30:00-05:00",
             "2026-12-20T19:30:00-05:00",
             "2026-12-21T13:10:00-05:00",
             "2026-12-21T15:10:00-05:00",
@@ -380,7 +340,6 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-20T16:00:00-05:00",
             "2026-12-20T19:00:00-05:00",
             "2026-12-21T13:20:00-05:00",
             "2026-12-21T16:10:00-05:00",
@@ -391,7 +350,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-20T15:10:00-05:00",
             "2026-12-20T18:30:00-05:00",
             "2026-12-21T15:55:00-05:00",
             "2026-12-21T18:30:00-05:00"
@@ -402,6 +360,13 @@
           "title": "A CLOCKWORK ORANGE",
           "showtimes": [
             "2026-12-21T19:10:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-21T13:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
         },
@@ -420,14 +385,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-20T17:10:00-05:00",
-            "2026-12-21T14:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3389/seats"
-        },
-        {
           "title": "La Bola Negra",
           "showtimes": [
             "2026-12-20T21:05:00-05:00",
@@ -441,6 +398,13 @@
             "2026-12-21T11:15:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3391/seats"
+        },
+        {
+          "title": "Possible Love",
+          "showtimes": [
+            "2026-12-21T14:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3392/seats"
         },
         {
           "title": "Ray Gunn",
