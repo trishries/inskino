@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T14:59:42-05:00",
+  "lastUpdated": "2026-12-21T17:28:04-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -256,20 +256,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "POETRY",
-          "showtimes": [
-            "2026-12-21T15:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31765"
-        },
-        {
-          "title": "THE SACRIFICE",
-          "showtimes": [
-            "2026-12-21T16:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31766"
-        },
-        {
           "title": "THE DAY SHE RETURNS",
           "showtimes": [
             "2026-12-21T18:15:00-05:00",
@@ -357,17 +343,8 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-21T13:30:00-05:00",
-            "2026-12-22T13:30:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
-        },
-        {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-21T13:10:00-05:00",
             "2026-12-21T15:10:00-05:00",
             "2026-12-21T17:10:00-05:00",
             "2026-12-21T19:20:00-05:00",
@@ -391,14 +368,6 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
         },
         {
-          "title": "STRAIGHT CIRCLE",
-          "showtimes": [
-            "2026-12-21T13:40:00-05:00",
-            "2026-12-22T13:40:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
-        },
-        {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
             "2026-12-21T15:55:00-05:00",
@@ -407,6 +376,20 @@
             "2026-12-22T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
+        },
+        {
+          "title": "JANE ELLIOTT AGAINST THE WORLD",
+          "showtimes": [
+            "2026-12-22T13:30:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
+        },
+        {
+          "title": "STRAIGHT CIRCLE",
+          "showtimes": [
+            "2026-12-22T13:40:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
         }
       ]
     },
@@ -415,13 +398,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-21T14:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3392/seats"
-        },
         {
           "title": "La Bola Negra",
           "showtimes": [
