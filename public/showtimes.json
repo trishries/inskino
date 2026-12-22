@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T20:11:09-05:00",
+  "lastUpdated": "2026-12-21T22:39:22-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -235,13 +235,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "SUSPIRIA [4K DCP]",
-          "showtimes": [
-            "2026-12-21T21:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31769"
-        },
-        {
           "title": "A SEPARATION",
           "showtimes": [
             "2026-12-22T15:45:00-05:00"
@@ -293,40 +286,9 @@
         {
           "title": "A CLOCKWORK ORANGE",
           "showtimes": [
-            "2026-12-21T19:10:00-05:00",
             "2026-12-22T19:10:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
-        },
-        {
-          "title": "MAGIC HOUR",
-          "showtimes": [
-            "2026-12-21T19:20:00-05:00",
-            "2026-12-22T13:10:00-05:00",
-            "2026-12-22T15:10:00-05:00",
-            "2026-12-22T17:10:00-05:00",
-            "2026-12-22T19:20:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
-        },
-        {
-          "title": "MINOTAUR",
-          "showtimes": [
-            "2026-12-21T19:00:00-05:00",
-            "2026-12-22T13:20:00-05:00",
-            "2026-12-22T16:10:00-05:00",
-            "2026-12-22T19:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
-        },
-        {
-          "title": "YOU CAN SEE EVERYTHING",
-          "showtimes": [
-            "2026-12-21T18:30:00-05:00",
-            "2026-12-22T15:55:00-05:00",
-            "2026-12-22T18:30:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-21"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
         },
         {
           "title": "FJORD",
@@ -343,9 +305,36 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
         },
         {
+          "title": "MAGIC HOUR",
+          "showtimes": [
+            "2026-12-22T13:10:00-05:00",
+            "2026-12-22T15:10:00-05:00",
+            "2026-12-22T17:10:00-05:00",
+            "2026-12-22T19:20:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
+        },
+        {
+          "title": "MINOTAUR",
+          "showtimes": [
+            "2026-12-22T13:20:00-05:00",
+            "2026-12-22T16:10:00-05:00",
+            "2026-12-22T19:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
+        },
+        {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
             "2026-12-22T13:40:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
+        },
+        {
+          "title": "YOU CAN SEE EVERYTHING",
+          "showtimes": [
+            "2026-12-22T15:55:00-05:00",
+            "2026-12-22T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-22"
         }
@@ -359,10 +348,9 @@
         {
           "title": "Ray Gunn",
           "showtimes": [
-            "2026-12-21T22:05:00-05:00",
             "2026-12-22T12:00:00-05:00"
           ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3394/seats"
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3395/seats"
         },
         {
           "title": "La Bola Negra",
