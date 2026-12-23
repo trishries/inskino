@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T07:12:26-05:00",
+  "lastUpdated": "2026-12-23T12:40:29-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -220,13 +220,6 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31778"
         },
         {
-          "title": "ONCE UPON A TIME IN THE WEST",
-          "showtimes": [
-            "2026-12-23T14:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31779"
-        },
-        {
           "title": "PANELSTORY, OR HOW A HOUSING DEVELOPMENT IS BORN",
           "showtimes": [
             "2026-12-23T17:40:00-05:00"
@@ -392,13 +385,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-23T11:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3397/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
