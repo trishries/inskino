@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T12:40:29-05:00",
+  "lastUpdated": "2026-12-23T15:32:04-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -212,13 +212,6 @@
       "url": "https://metrograph.com",
       "status": "ok",
       "films": [
-        {
-          "title": "SCARFACE [35MM]",
-          "showtimes": [
-            "2026-12-23T14:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31778"
-        },
         {
           "title": "PANELSTORY, OR HOW A HOUSING DEVELOPMENT IS BORN",
           "showtimes": [
