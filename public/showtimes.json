@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T15:31:08-05:00",
+  "lastUpdated": "2026-12-24T18:20:46-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -229,18 +229,19 @@
       "status": "ok",
       "films": [
         {
-          "title": "REX: A DINOSAUR'S STORY",
+          "title": "CAROL [35MM]",
           "showtimes": [
-            "2026-12-24T15:00:00-05:00"
+            "2026-12-24T19:15:00-05:00",
+            "2026-12-25T14:45:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31617"
         },
         {
-          "title": "THE UMBRELLAS OF CHERBOURG",
+          "title": "A TALE OF WINTER",
           "showtimes": [
-            "2026-12-24T17:15:00-05:00"
+            "2026-12-24T19:20:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31618"
         },
         {
           "title": "THE LAND BEFORE TIME",
@@ -264,25 +265,11 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626"
         },
         {
-          "title": "IMITATION OF LIFE",
-          "showtimes": [
-            "2026-12-25T14:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31624"
-        },
-        {
           "title": "BATMAN RETURNS",
           "showtimes": [
             "2026-12-25T19:15:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31629"
-        },
-        {
-          "title": "THIEF",
-          "showtimes": [
-            "2026-12-25T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31632"
         }
       ]
     },
@@ -303,17 +290,8 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
         },
         {
-          "title": "JANE ELLIOTT AGAINST THE WORLD",
-          "showtimes": [
-            "2026-12-24T13:10:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
-        },
-        {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-24T12:55:00-05:00",
-            "2026-12-24T14:55:00-05:00",
             "2026-12-24T16:55:00-05:00",
             "2026-12-24T19:00:00-05:00",
             "2026-12-25T12:45:00-05:00",
@@ -324,19 +302,11 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-24T13:00:00-05:00",
             "2026-12-24T15:50:00-05:00",
             "2026-12-24T18:40:00-05:00",
             "2026-12-25T13:15:00-05:00",
             "2026-12-25T18:00:00-05:00",
             "2026-12-25T20:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
-        },
-        {
-          "title": "STRAIGHT CIRCLE",
-          "showtimes": [
-            "2026-12-24T13:15:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
         },
