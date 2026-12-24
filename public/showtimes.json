@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T07:20:35-05:00",
+  "lastUpdated": "2026-12-24T12:29:19-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -229,21 +229,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "BEAUTY AND THE BEAST",
-          "showtimes": [
-            "2026-12-24T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31611"
-        },
-        {
-          "title": "THE LAND BEFORE TIME",
-          "showtimes": [
-            "2026-12-24T11:15:00-05:00",
-            "2026-12-25T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31612"
-        },
-        {
           "title": "THE THIN MAN",
           "showtimes": [
             "2026-12-24T13:00:00-05:00"
@@ -279,6 +264,13 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31616"
         },
         {
+          "title": "THE LAND BEFORE TIME",
+          "showtimes": [
+            "2026-12-25T11:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622"
+        },
+        {
           "title": "REX: A DINOSAUR'S STORY [EASY READER VERSION]",
           "showtimes": [
             "2026-12-25T12:30:00-05:00"
@@ -291,13 +283,6 @@
             "2026-12-25T12:50:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626"
-        },
-        {
-          "title": "CAROL [35MM]",
-          "showtimes": [
-            "2026-12-25T14:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31625"
         },
         {
           "title": "BATMAN RETURNS",
@@ -399,20 +384,19 @@
       "status": "ok",
       "films": [
         {
-          "title": "Ray Gunn",
-          "showtimes": [
-            "2026-12-24T11:45:00-05:00",
-            "2026-12-24T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3400/seats"
-        },
-        {
           "title": "La Bola Negra",
           "showtimes": [
             "2026-12-24T14:40:00-05:00",
             "2026-12-25T17:30:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3401/seats"
+        },
+        {
+          "title": "Ray Gunn",
+          "showtimes": [
+            "2026-12-24T18:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3402/seats"
         },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
