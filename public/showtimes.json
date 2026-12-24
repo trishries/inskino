@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-23T18:38:34-05:00",
+  "lastUpdated": "2026-12-23T21:59:30-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -213,13 +213,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "DEATH TO SMOOCHY",
-          "showtimes": [
-            "2026-12-23T19:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31783"
-        },
-        {
           "title": "LOST HIGHWAY",
           "showtimes": [
             "2026-12-23T21:50:00-05:00"
@@ -290,53 +283,12 @@
       "status": "ok",
       "films": [
         {
-          "title": "A CLOCKWORK ORANGE",
-          "showtimes": [
-            "2026-12-23T19:10:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-23"
-        },
-        {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-23T15:35:00-05:00",
             "2026-12-24T15:15:00-05:00",
             "2026-12-24T18:50:00-05:00"
           ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-23"
-        },
-        {
-          "title": "MAGIC HOUR",
-          "showtimes": [
-            "2026-12-23T17:10:00-05:00",
-            "2026-12-23T19:20:00-05:00",
-            "2026-12-24T12:55:00-05:00",
-            "2026-12-24T14:55:00-05:00",
-            "2026-12-24T16:55:00-05:00",
-            "2026-12-24T19:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-23"
-        },
-        {
-          "title": "MINOTAUR",
-          "showtimes": [
-            "2026-12-23T16:10:00-05:00",
-            "2026-12-23T19:00:00-05:00",
-            "2026-12-24T13:00:00-05:00",
-            "2026-12-24T15:50:00-05:00",
-            "2026-12-24T18:40:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-23"
-        },
-        {
-          "title": "YOU CAN SEE EVERYTHING",
-          "showtimes": [
-            "2026-12-23T15:55:00-05:00",
-            "2026-12-23T18:30:00-05:00",
-            "2026-12-24T15:35:00-05:00",
-            "2026-12-24T18:15:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-23"
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
         },
         {
           "title": "JANE ELLIOTT AGAINST THE WORLD",
@@ -346,9 +298,36 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
         },
         {
+          "title": "MAGIC HOUR",
+          "showtimes": [
+            "2026-12-24T12:55:00-05:00",
+            "2026-12-24T14:55:00-05:00",
+            "2026-12-24T16:55:00-05:00",
+            "2026-12-24T19:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
+        },
+        {
+          "title": "MINOTAUR",
+          "showtimes": [
+            "2026-12-24T13:00:00-05:00",
+            "2026-12-24T15:50:00-05:00",
+            "2026-12-24T18:40:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
+        },
+        {
           "title": "STRAIGHT CIRCLE",
           "showtimes": [
             "2026-12-24T13:15:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
+        },
+        {
+          "title": "YOU CAN SEE EVERYTHING",
+          "showtimes": [
+            "2026-12-24T15:35:00-05:00",
+            "2026-12-24T18:15:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-24"
         }
@@ -359,13 +338,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "The Girl With the Dragon Tattoo",
-          "showtimes": [
-            "2026-12-23T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3354/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
