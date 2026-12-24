@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-24T12:29:19-05:00",
+  "lastUpdated": "2026-12-24T15:31:08-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -229,32 +229,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE THIN MAN",
-          "showtimes": [
-            "2026-12-24T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31614"
-        },
-        {
-          "title": "THE GOLD RUSH",
-          "showtimes": [
-            "2026-12-24T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31613"
-        },
-        {
           "title": "REX: A DINOSAUR'S STORY",
           "showtimes": [
             "2026-12-24T15:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31615"
-        },
-        {
-          "title": "BLACK NARCISSUS",
-          "showtimes": [
-            "2026-12-24T17:10:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31619"
         },
         {
           "title": "THE UMBRELLAS OF CHERBOURG",
@@ -283,6 +262,13 @@
             "2026-12-25T12:50:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626"
+        },
+        {
+          "title": "IMITATION OF LIFE",
+          "showtimes": [
+            "2026-12-25T14:40:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31624"
         },
         {
           "title": "BATMAN RETURNS",
@@ -384,14 +370,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "La Bola Negra",
-          "showtimes": [
-            "2026-12-24T14:40:00-05:00",
-            "2026-12-25T17:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3401/seats"
-        },
-        {
           "title": "Ray Gunn",
           "showtimes": [
             "2026-12-24T18:30:00-05:00"
@@ -413,6 +391,13 @@
             "2026-12-25T13:45:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3408/seats"
+        },
+        {
+          "title": "La Bola Negra",
+          "showtimes": [
+            "2026-12-25T17:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3409/seats"
         }
       ]
     },
