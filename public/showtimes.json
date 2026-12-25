@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T07:05:59-05:00",
+  "lastUpdated": "2026-12-25T12:26:38-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -255,27 +255,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE LAND BEFORE TIME",
-          "showtimes": [
-            "2026-12-25T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31622"
-        },
-        {
-          "title": "MY NEIGHBOR TOTORO",
-          "showtimes": [
-            "2026-12-25T12:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31626"
-        },
-        {
-          "title": "BATMAN RETURNS",
-          "showtimes": [
-            "2026-12-25T19:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31629"
-        },
-        {
           "title": "FANTASIA",
           "showtimes": [
             "2026-12-26T11:00:00-05:00"
@@ -415,15 +394,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-25T10:30:00-05:00",
-            "2026-12-25T21:00:00-05:00",
-            "2026-12-26T18:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3407/seats"
-        },
-        {
           "title": "Possible Love",
           "showtimes": [
             "2026-12-25T13:45:00-05:00"
@@ -437,6 +407,14 @@
             "2026-12-26T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3409/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-25T21:00:00-05:00",
+            "2026-12-26T18:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3410/seats"
         },
         {
           "title": "Princess Mononoke ",
