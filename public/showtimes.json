@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T15:28:42-05:00",
+  "lastUpdated": "2026-12-25T18:17:08-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -327,7 +327,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-25T14:40:00-05:00",
             "2026-12-25T17:35:00-05:00",
             "2026-12-25T20:30:00-05:00",
             "2026-12-26T14:40:00-05:00",
@@ -339,9 +338,8 @@
         {
           "title": "MAGIC HOUR",
           "showtimes": [
-            "2026-12-25T12:45:00-05:00",
             "2026-12-25T16:00:00-05:00",
-            "2026-12-26T12:45:00-05:00",
+            "2026-12-26T12:10:00-05:00",
             "2026-12-26T16:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-25"
@@ -349,7 +347,6 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-25T13:15:00-05:00",
             "2026-12-25T18:00:00-05:00",
             "2026-12-25T20:45:00-05:00",
             "2026-12-26T13:15:00-05:00",
@@ -361,8 +358,6 @@
         {
           "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "showtimes": [
-            "2026-12-25T12:50:00-05:00",
-            "2026-12-25T15:55:00-05:00",
             "2026-12-25T18:10:00-05:00",
             "2026-12-25T21:00:00-05:00",
             "2026-12-26T12:50:00-05:00",
@@ -375,7 +370,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-25T12:40:00-05:00",
             "2026-12-25T14:45:00-05:00",
             "2026-12-25T17:45:00-05:00",
             "2026-12-25T20:00:00-05:00",
@@ -393,14 +387,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "La Bola Negra",
-          "showtimes": [
-            "2026-12-25T17:30:00-05:00",
-            "2026-12-26T21:55:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3409/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
@@ -422,6 +408,13 @@
             "2026-12-26T15:45:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3335/seats"
+        },
+        {
+          "title": "La Bola Negra",
+          "showtimes": [
+            "2026-12-26T21:55:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3412/seats"
         }
       ]
     },
