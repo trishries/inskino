@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T06:37:13-05:00",
+  "lastUpdated": "2026-12-26T11:43:09-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -255,13 +255,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "FANTASIA",
-          "showtimes": [
-            "2026-12-26T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31633"
-        },
-        {
           "title": "BLACK NARCISSUS",
           "showtimes": [
             "2026-12-26T11:30:00-05:00"
@@ -302,6 +295,13 @@
             "2026-12-26T19:10:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31639"
+        },
+        {
+          "title": "CAROL [DCP]",
+          "showtimes": [
+            "2026-12-26T19:15:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31640"
         },
         {
           "title": "BOOGIE NIGHTS",
