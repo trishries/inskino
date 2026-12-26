@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-25T18:17:08-05:00",
+  "lastUpdated": "2026-12-25T21:43:12-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -255,6 +255,14 @@
       "status": "ok",
       "films": [
         {
+          "title": "THIEF",
+          "showtimes": [
+            "2026-12-25T21:45:00-05:00",
+            "2026-12-26T16:30:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31632"
+        },
+        {
           "title": "FANTASIA",
           "showtimes": [
             "2026-12-26T11:00:00-05:00"
@@ -288,13 +296,6 @@
             "2026-12-26T16:20:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31636"
-        },
-        {
-          "title": "THIEF",
-          "showtimes": [
-            "2026-12-26T16:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31637"
         },
         {
           "title": "THE GRANDMASTER [EXTENDED HONG KONG CUT]",
@@ -336,15 +337,6 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-25"
         },
         {
-          "title": "MAGIC HOUR",
-          "showtimes": [
-            "2026-12-25T16:00:00-05:00",
-            "2026-12-26T12:10:00-05:00",
-            "2026-12-26T16:00:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-25"
-        },
-        {
           "title": "MINOTAUR",
           "showtimes": [
             "2026-12-25T18:00:00-05:00",
@@ -370,7 +362,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-25T14:45:00-05:00",
             "2026-12-25T17:45:00-05:00",
             "2026-12-25T20:00:00-05:00",
             "2026-12-26T12:40:00-05:00",
@@ -379,6 +370,14 @@
             "2026-12-26T20:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-25"
+        },
+        {
+          "title": "MAGIC HOUR",
+          "showtimes": [
+            "2026-12-26T12:10:00-05:00",
+            "2026-12-26T16:00:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-26"
         }
       ]
     },
@@ -387,14 +386,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2026-12-25T21:00:00-05:00",
-            "2026-12-26T18:25:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3410/seats"
-        },
         {
           "title": "Princess Mononoke ",
           "showtimes": [
@@ -408,6 +399,13 @@
             "2026-12-26T15:45:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3335/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-26T18:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3411/seats"
         },
         {
           "title": "La Bola Negra",
