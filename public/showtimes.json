@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T11:43:09-05:00",
+  "lastUpdated": "2026-12-26T14:20:31-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -255,39 +255,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "BLACK NARCISSUS",
-          "showtimes": [
-            "2026-12-26T11:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31634"
-        },
-        {
-          "title": "THE TREE OF LIFE",
-          "showtimes": [
-            "2026-12-26T13:35:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31635"
-        },
-        {
-          "title": "THE TRAIN",
-          "showtimes": [
-            "2026-12-26T13:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31638"
-        },
-        {
           "title": "IKIRU",
           "showtimes": [
             "2026-12-26T16:20:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31636"
-        },
-        {
-          "title": "THIEF",
-          "showtimes": [
-            "2026-12-26T16:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31637"
         },
         {
           "title": "THE GRANDMASTER [EXTENDED HONG KONG CUT]",
@@ -455,13 +427,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Princess Mononoke ",
-          "showtimes": [
-            "2026-12-26T12:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3367/seats"
-        },
         {
           "title": "Beau Travail ",
           "showtimes": [
