@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T12:11:29-05:00",
+  "lastUpdated": "2026-12-27T14:33:33-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -226,20 +226,6 @@
       "url": "https://metrograph.com",
       "status": "ok",
       "films": [
-        {
-          "title": "THE HUDSUCKER PROXY",
-          "showtimes": [
-            "2026-12-27T12:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31645"
-        },
-        {
-          "title": "A TALE OF THE WIND",
-          "showtimes": [
-            "2026-12-27T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31646"
-        },
         {
           "title": "SARABAND",
           "showtimes": [
