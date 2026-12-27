@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T06:43:36-05:00",
+  "lastUpdated": "2026-12-27T12:11:29-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -227,20 +227,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "MY NEIGHBOR TOTORO",
-          "showtimes": [
-            "2026-12-27T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31643"
-        },
-        {
-          "title": "THE LAND BEFORE TIME",
-          "showtimes": [
-            "2026-12-27T11:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31644"
-        },
-        {
           "title": "THE HUDSUCKER PROXY",
           "showtimes": [
             "2026-12-27T12:50:00-05:00"
@@ -288,13 +274,6 @@
             "2026-12-27T21:50:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31653"
-        },
-        {
-          "title": "SORCERER",
-          "showtimes": [
-            "2026-12-27T22:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31654"
         },
         {
           "title": "THE LOST WORLD",
@@ -424,13 +403,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Metropolis",
-          "showtimes": [
-            "2026-12-27T11:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3292/seats"
-        },
         {
           "title": "Mank",
           "showtimes": [
