@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-27T17:45:51-05:00",
+  "lastUpdated": "2026-12-27T21:37:04-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -227,27 +227,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "UNDER THE SKIN",
-          "showtimes": [
-            "2026-12-27T17:25:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31650"
-        },
-        {
-          "title": "BLACK NARCISSUS",
-          "showtimes": [
-            "2026-12-27T19:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31652"
-        },
-        {
-          "title": "CLIMAX",
-          "showtimes": [
-            "2026-12-27T19:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31651"
-        },
-        {
           "title": "PHANTOM THREAD [35MM]",
           "showtimes": [
             "2026-12-27T21:50:00-05:00"
@@ -320,7 +299,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-27T15:35:00-05:00",
             "2026-12-27T18:45:00-05:00",
             "2026-12-28T12:40:00-05:00",
             "2026-12-28T15:35:00-05:00",
@@ -329,18 +307,8 @@
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-27"
         },
         {
-          "title": "MAGIC HOUR",
-          "showtimes": [
-            "2026-12-27T17:20:00-05:00",
-            "2026-12-28T12:30:00-05:00",
-            "2026-12-28T17:20:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-27"
-        },
-        {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-27T14:30:00-05:00",
             "2026-12-27T19:00:00-05:00",
             "2026-12-28T14:30:00-05:00",
             "2026-12-28T19:00:00-05:00"
@@ -350,8 +318,6 @@
         {
           "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "showtimes": [
-            "2026-12-27T14:45:00-05:00",
-            "2026-12-27T16:45:00-05:00",
             "2026-12-27T19:15:00-05:00",
             "2026-12-28T12:45:00-05:00",
             "2026-12-28T14:45:00-05:00",
@@ -363,13 +329,20 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-27T15:45:00-05:00",
             "2026-12-27T18:30:00-05:00",
             "2026-12-28T12:25:00-05:00",
             "2026-12-28T15:45:00-05:00",
             "2026-12-28T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-27"
+        },
+        {
+          "title": "MAGIC HOUR",
+          "showtimes": [
+            "2026-12-28T12:30:00-05:00",
+            "2026-12-28T17:20:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-28"
         }
       ]
     },
@@ -379,19 +352,18 @@
       "status": "ok",
       "films": [
         {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-27T18:40:00-05:00",
-            "2026-12-28T11:50:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3413/seats"
-        },
-        {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
             "2026-12-27T22:15:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3414/seats"
+        },
+        {
+          "title": "Possible Love",
+          "showtimes": [
+            "2026-12-28T11:50:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3415/seats"
         },
         {
           "title": "Ray Gunn",
