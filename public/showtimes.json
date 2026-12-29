@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T08:27:18-05:00",
+  "lastUpdated": "2026-12-29T13:25:29-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -219,13 +219,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE GODFATHER PART II",
-          "showtimes": [
-            "2026-12-29T12:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31700"
-        },
-        {
           "title": "FORBIDDEN PLANET",
           "showtimes": [
             "2026-12-29T14:20:00-05:00"
@@ -382,14 +375,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "La Bola Negra",
-          "showtimes": [
-            "2026-12-29T11:40:00-05:00",
-            "2026-12-30T22:05:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3418/seats"
-        },
-        {
           "title": "The Curious Case of Benjamin Button",
           "showtimes": [
             "2026-12-29T15:15:00-05:00"
@@ -424,6 +409,13 @@
             "2026-12-30T18:30:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3294/seats"
+        },
+        {
+          "title": "La Bola Negra",
+          "showtimes": [
+            "2026-12-30T22:05:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3423/seats"
         }
       ]
     },
