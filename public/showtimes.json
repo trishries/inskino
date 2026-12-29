@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T16:16:07-05:00",
+  "lastUpdated": "2026-12-28T19:08:11-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -209,27 +209,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE TREE OF LIFE",
-          "showtimes": [
-            "2026-12-28T16:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31695"
-        },
-        {
-          "title": "DIE HARD [35MM]",
-          "showtimes": [
-            "2026-12-28T19:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31712"
-        },
-        {
-          "title": "PATHER PANCHALI",
-          "showtimes": [
-            "2026-12-28T19:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31697"
-        },
-        {
           "title": "METROPOLITAN",
           "showtimes": [
             "2026-12-28T21:45:00-05:00"
@@ -315,7 +294,6 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-28T14:30:00-05:00",
             "2026-12-28T19:00:00-05:00",
             "2026-12-29T14:30:00-05:00",
             "2026-12-29T19:00:00-05:00"
@@ -325,7 +303,6 @@
         {
           "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "showtimes": [
-            "2026-12-28T14:45:00-05:00",
             "2026-12-28T16:45:00-05:00",
             "2026-12-28T19:15:00-05:00",
             "2026-12-29T12:45:00-05:00",
