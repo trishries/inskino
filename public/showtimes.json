@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T19:08:11-05:00",
+  "lastUpdated": "2026-12-28T21:09:06-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -209,11 +209,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "METROPOLITAN",
+          "title": "THIEF",
           "showtimes": [
             "2026-12-28T21:45:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31786"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31698"
         },
         {
           "title": "THE GODFATHER PART II",
@@ -274,20 +274,10 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2026-12-28T15:35:00-05:00",
             "2026-12-28T18:45:00-05:00",
             "2026-12-29T12:40:00-05:00",
             "2026-12-29T15:35:00-05:00",
             "2026-12-29T18:45:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-28"
-        },
-        {
-          "title": "MAGIC HOUR",
-          "showtimes": [
-            "2026-12-28T17:20:00-05:00",
-            "2026-12-29T12:30:00-05:00",
-            "2026-12-29T17:20:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-28"
         },
@@ -303,7 +293,6 @@
         {
           "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "showtimes": [
-            "2026-12-28T16:45:00-05:00",
             "2026-12-28T19:15:00-05:00",
             "2026-12-29T12:45:00-05:00",
             "2026-12-29T14:45:00-05:00",
@@ -315,13 +304,20 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2026-12-28T15:45:00-05:00",
             "2026-12-28T18:30:00-05:00",
             "2026-12-29T12:25:00-05:00",
             "2026-12-29T15:45:00-05:00",
             "2026-12-29T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-28"
+        },
+        {
+          "title": "MAGIC HOUR",
+          "showtimes": [
+            "2026-12-29T12:30:00-05:00",
+            "2026-12-29T17:20:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-29"
         }
       ]
     },
@@ -330,13 +326,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "The Big Sleep",
-          "showtimes": [
-            "2026-12-28T18:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3293/seats"
-        },
         {
           "title": "La Bola Negra",
           "showtimes": [
