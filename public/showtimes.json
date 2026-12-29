@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T23:31:56-05:00",
+  "lastUpdated": "2026-12-29T08:27:18-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -15,107 +15,75 @@
         {
           "title": "COWARD",
           "showtimes": [
-            "2026-12-28T10:35:00-05:00",
-            "2026-12-28T12:50:00-05:00",
-            "2026-12-28T15:45:00-05:00",
-            "2026-12-28T18:40:00-05:00",
-            "2026-12-28T21:35:00-05:00",
             "2026-12-29T10:35:00-05:00",
             "2026-12-29T12:50:00-05:00",
             "2026-12-29T15:45:00-05:00",
             "2026-12-29T18:40:00-05:00",
-            "2026-12-29T21:35:00-05:00"
+            "2026-12-29T21:35:00-05:00",
+            "2026-12-30T10:35:00-05:00",
+            "2026-12-30T12:50:00-05:00",
+            "2026-12-30T15:45:00-05:00",
+            "2026-12-30T21:35:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595024~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595050~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE DEVILS",
           "showtimes": [
-            "2026-12-28T14:10:00-05:00",
-            "2026-12-28T19:10:00-05:00",
-            "2026-12-28T21:45:00-05:00",
             "2026-12-29T14:10:00-05:00",
             "2026-12-29T19:10:00-05:00",
-            "2026-12-29T21:45:00-05:00"
+            "2026-12-29T21:45:00-05:00",
+            "2026-12-30T21:45:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595030~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595056~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "THE HISTORY OF CONCRETE",
           "showtimes": [
-            "2026-12-28T10:40:00-05:00",
-            "2026-12-28T16:45:00-05:00",
-            "2026-12-28T19:25:00-05:00",
             "2026-12-29T10:40:00-05:00",
             "2026-12-29T16:45:00-05:00",
-            "2026-12-29T19:25:00-05:00"
+            "2026-12-29T19:25:00-05:00",
+            "2026-12-30T19:05:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595026~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595052~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "JOSEPHINE",
           "showtimes": [
-            "2026-12-28T16:45:00-05:00",
-            "2026-12-29T16:45:00-05:00"
+            "2026-12-29T16:45:00-05:00",
+            "2026-12-30T16:25:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595041~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "LA BOLA NEGRA",
-          "showtimes": [
-            "2026-12-28T10:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595025~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595067~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "LA GRADIVA",
           "showtimes": [
-            "2026-12-28T11:30:00-05:00",
-            "2026-12-28T14:45:00-05:00",
-            "2026-12-28T18:00:00-05:00",
-            "2026-12-28T21:15:00-05:00",
             "2026-12-29T11:30:00-05:00",
             "2026-12-29T14:45:00-05:00",
             "2026-12-29T18:00:00-05:00",
-            "2026-12-29T21:15:00-05:00"
+            "2026-12-29T21:15:00-05:00",
+            "2026-12-30T11:30:00-05:00",
+            "2026-12-30T14:45:00-05:00",
+            "2026-12-30T18:00:00-05:00",
+            "2026-12-30T21:15:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595023~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595049~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "NAZA",
           "showtimes": [
-            "2026-12-28T12:40:00-05:00",
-            "2026-12-29T12:40:00-05:00"
+            "2026-12-29T12:40:00-05:00",
+            "2026-12-30T14:25:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595031~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595057~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "NUISANCE BEAR",
           "showtimes": [
-            "2026-12-28T14:40:00-05:00",
-            "2026-12-28T21:40:00-05:00",
             "2026-12-29T14:40:00-05:00",
             "2026-12-29T21:40:00-05:00"
           ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595036~8722a542-64c1-4c0b-af02-c3e8a239d769& "
-        },
-        {
-          "title": "ROSE",
-          "showtimes": [
-            "2026-12-28T10:50:00-05:00",
-            "2026-12-28T13:00:00-05:00",
-            "2026-12-28T15:15:00-05:00",
-            "2026-12-28T17:30:00-05:00",
-            "2026-12-28T19:40:00-05:00",
-            "2026-12-28T21:50:00-05:00",
-            "2026-12-29T10:50:00-05:00",
-            "2026-12-29T13:00:00-05:00",
-            "2026-12-29T15:15:00-05:00",
-            "2026-12-29T17:30:00-05:00",
-            "2026-12-29T19:40:00-05:00",
-            "2026-12-29T21:50:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595022~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595062~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         },
         {
           "title": "POSSIBLE LOVE",
@@ -123,6 +91,54 @@
             "2026-12-29T10:45:00-05:00"
           ],
           "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595051~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "ROSE",
+          "showtimes": [
+            "2026-12-29T10:50:00-05:00",
+            "2026-12-29T13:00:00-05:00",
+            "2026-12-29T15:15:00-05:00",
+            "2026-12-29T17:30:00-05:00",
+            "2026-12-29T19:40:00-05:00",
+            "2026-12-29T21:50:00-05:00",
+            "2026-12-30T15:15:00-05:00",
+            "2026-12-30T17:30:00-05:00",
+            "2026-12-30T19:40:00-05:00",
+            "2026-12-30T21:25:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595048~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "COWARD (OPEN CAPTIONING)",
+          "showtimes": [
+            "2026-12-30T18:40:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=593406~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "LA BOLA NEGRA",
+          "showtimes": [
+            "2026-12-30T11:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595077~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "LOOK BACK",
+          "showtimes": [
+            "2026-12-30T11:25:00-05:00",
+            "2026-12-30T14:00:00-05:00",
+            "2026-12-30T16:30:00-05:00",
+            "2026-12-30T19:00:00-05:00",
+            "2026-12-30T21:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595074~8722a542-64c1-4c0b-af02-c3e8a239d769& "
+        },
+        {
+          "title": "ROSE (OPEN CAPTIONING)",
+          "showtimes": [
+            "2026-12-30T13:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.ifccenter.com/websales/pages/ticketsearchcriteria.aspx?evtinfo=595079~8722a542-64c1-4c0b-af02-c3e8a239d769& "
         }
       ]
     },
@@ -134,72 +150,66 @@
         {
           "title": "TROUBLE IN PARADISE",
           "showtimes": [
-            "2026-12-28T12:20:00-05:00",
-            "2026-12-28T16:30:00-05:00",
-            "2026-12-28T20:20:00-05:00",
             "2026-12-29T13:00:00-05:00",
             "2026-12-29T17:20:00-05:00",
-            "2026-12-29T19:30:00-05:00"
+            "2026-12-29T19:30:00-05:00",
+            "2026-12-30T13:00:00-05:00",
+            "2026-12-30T17:20:00-05:00",
+            "2026-12-30T19:30:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/trouble-in-paradise"
         },
         {
           "title": "ACCIDENT",
           "showtimes": [
-            "2026-12-28T15:10:00-05:00",
-            "2026-12-28T20:00:00-05:00",
             "2026-12-29T15:10:00-05:00",
-            "2026-12-29T20:00:00-05:00"
+            "2026-12-29T20:00:00-05:00",
+            "2026-12-30T15:10:00-05:00",
+            "2026-12-30T20:00:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/accident-2026"
         },
         {
           "title": "TO HOLD A MOUNTAIN",
           "showtimes": [
-            "2026-12-28T12:50:00-05:00",
-            "2026-12-28T17:40:00-05:00",
             "2026-12-29T12:50:00-05:00",
-            "2026-12-29T17:40:00-05:00"
+            "2026-12-29T17:40:00-05:00",
+            "2026-12-30T12:50:00-05:00",
+            "2026-12-30T17:40:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/to-hold-a-mountain"
         },
         {
           "title": "THE FRIEND'S HOUSE IS HERE",
           "showtimes": [
-            "2026-12-28T14:40:00-05:00",
-            "2026-12-28T20:40:00-05:00",
             "2026-12-29T14:40:00-05:00",
-            "2026-12-29T20:40:00-05:00"
+            "2026-12-29T20:40:00-05:00",
+            "2026-12-30T14:40:00-05:00",
+            "2026-12-30T20:40:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/the-friends-house-is-here"
         },
         {
           "title": "ALL OF A SUDDEN",
           "showtimes": [
-            "2026-12-28T12:15:00-05:00",
-            "2026-12-28T19:45:00-05:00",
             "2026-12-29T12:15:00-05:00",
-            "2026-12-29T16:00:00-05:00"
+            "2026-12-29T16:00:00-05:00",
+            "2026-12-30T12:15:00-05:00",
+            "2026-12-30T16:00:00-05:00",
+            "2026-12-30T19:45:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/all-of-a-sudden"
         },
         {
           "title": "FATHERLAND",
           "showtimes": [
-            "2026-12-28T16:50:00-05:00",
-            "2026-12-28T18:45:00-05:00",
             "2026-12-29T12:40:00-05:00",
             "2026-12-29T16:50:00-05:00",
-            "2026-12-29T18:45:00-05:00"
+            "2026-12-29T18:45:00-05:00",
+            "2026-12-30T12:40:00-05:00",
+            "2026-12-30T16:50:00-05:00"
           ],
           "ticketUrl": "https://my.filmforum.org/events/fatherland"
-        },
-        {
-          "title": "THE DOLL",
-          "showtimes": [
-            "2026-12-28T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://my.filmforum.org/events/the-doll-silent-lubitsch"
         }
       ]
     },
@@ -214,13 +224,6 @@
             "2026-12-29T12:15:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31700"
-        },
-        {
-          "title": "TESTAMENT OF ORPHEUS",
-          "showtimes": [
-            "2026-12-29T12:30:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31708"
         },
         {
           "title": "FORBIDDEN PLANET",
@@ -256,6 +259,55 @@
             "2026-12-29T21:45:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31703"
+        },
+        {
+          "title": "MY NEIGHBOR TOTORO",
+          "showtimes": [
+            "2026-12-30T11:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31710"
+        },
+        {
+          "title": "IL POSTO",
+          "showtimes": [
+            "2026-12-30T11:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31709"
+        },
+        {
+          "title": "DIE HARD [35MM]",
+          "showtimes": [
+            "2026-12-30T13:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31713"
+        },
+        {
+          "title": "NO HOME MOVIE",
+          "showtimes": [
+            "2026-12-30T13:15:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31711"
+        },
+        {
+          "title": "PARASITE",
+          "showtimes": [
+            "2026-12-30T16:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31717"
+        },
+        {
+          "title": "CAROL [DCP]",
+          "showtimes": [
+            "2026-12-30T18:50:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31715"
+        },
+        {
+          "title": "BOOGIE NIGHTS",
+          "showtimes": [
+            "2026-12-30T21:15:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31718"
         }
       ]
     },
@@ -265,21 +317,14 @@
       "status": "ok",
       "films": [
         {
-          "title": "YOU CAN SEE EVERYTHING",
-          "showtimes": [
-            "2026-12-28T18:30:00-05:00",
-            "2026-12-29T12:25:00-05:00",
-            "2026-12-29T15:45:00-05:00",
-            "2026-12-29T18:30:00-05:00"
-          ],
-          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-28"
-        },
-        {
           "title": "FJORD",
           "showtimes": [
             "2026-12-29T12:40:00-05:00",
             "2026-12-29T15:35:00-05:00",
-            "2026-12-29T18:45:00-05:00"
+            "2026-12-29T18:45:00-05:00",
+            "2026-12-30T12:40:00-05:00",
+            "2026-12-30T15:35:00-05:00",
+            "2026-12-30T18:45:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-29"
         },
@@ -287,7 +332,9 @@
           "title": "MAGIC HOUR",
           "showtimes": [
             "2026-12-29T12:30:00-05:00",
-            "2026-12-29T17:20:00-05:00"
+            "2026-12-29T17:20:00-05:00",
+            "2026-12-30T12:30:00-05:00",
+            "2026-12-30T17:20:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-29"
         },
@@ -295,7 +342,9 @@
           "title": "MINOTAUR",
           "showtimes": [
             "2026-12-29T14:30:00-05:00",
-            "2026-12-29T19:00:00-05:00"
+            "2026-12-29T19:00:00-05:00",
+            "2026-12-30T14:30:00-05:00",
+            "2026-12-30T19:00:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-29"
         },
@@ -305,7 +354,23 @@
             "2026-12-29T12:45:00-05:00",
             "2026-12-29T14:45:00-05:00",
             "2026-12-29T16:45:00-05:00",
-            "2026-12-29T19:15:00-05:00"
+            "2026-12-29T19:15:00-05:00",
+            "2026-12-30T12:45:00-05:00",
+            "2026-12-30T14:45:00-05:00",
+            "2026-12-30T16:45:00-05:00",
+            "2026-12-30T19:15:00-05:00"
+          ],
+          "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-29"
+        },
+        {
+          "title": "YOU CAN SEE EVERYTHING",
+          "showtimes": [
+            "2026-12-29T12:25:00-05:00",
+            "2026-12-29T15:45:00-05:00",
+            "2026-12-29T18:30:00-05:00",
+            "2026-12-30T12:25:00-05:00",
+            "2026-12-30T15:45:00-05:00",
+            "2026-12-30T18:30:00-05:00"
           ],
           "ticketUrl": "http://www.fandango.com/quadcinema_aaefp/theaterpage?date=2026-12-29"
         }
@@ -319,7 +384,8 @@
         {
           "title": "La Bola Negra",
           "showtimes": [
-            "2026-12-29T11:40:00-05:00"
+            "2026-12-29T11:40:00-05:00",
+            "2026-12-30T22:05:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3418/seats"
         },
@@ -333,7 +399,8 @@
         {
           "title": "Possible Love",
           "showtimes": [
-            "2026-12-29T19:00:00-05:00"
+            "2026-12-29T19:00:00-05:00",
+            "2026-12-30T11:15:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3419/seats"
         },
@@ -343,6 +410,20 @@
             "2026-12-29T22:30:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3420/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2026-12-30T15:00:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3422/seats"
+        },
+        {
+          "title": "L.A. Confidential",
+          "showtimes": [
+            "2026-12-30T18:30:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3294/seats"
         }
       ]
     },
