@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T07:45:20-05:00",
+  "lastUpdated": "2026-12-30T13:10:47-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -220,13 +220,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "IL POSTO",
-          "showtimes": [
-            "2026-12-30T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31709"
-        },
-        {
           "title": "DIE HARD [35MM]",
           "showtimes": [
             "2026-12-30T13:00:00-05:00"
@@ -254,13 +247,6 @@
             "2026-12-30T18:50:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31715"
-        },
-        {
-          "title": "BOOGIE NIGHTS",
-          "showtimes": [
-            "2026-12-30T21:15:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31718"
         },
         {
           "title": "FANTASIA",
@@ -383,13 +369,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "Possible Love",
-          "showtimes": [
-            "2026-12-30T11:15:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3421/seats"
-        },
         {
           "title": "The Further Mis-Adventures of Cliff Booth",
           "showtimes": [
