@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T16:10:13-05:00",
+  "lastUpdated": "2026-12-30T19:20:00-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -220,21 +220,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "PARASITE",
-          "showtimes": [
-            "2026-12-30T16:00:00-05:00",
-            "2026-12-31T13:45:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31717"
-        },
-        {
-          "title": "CAROL [DCP]",
-          "showtimes": [
-            "2026-12-30T18:50:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31715"
-        },
-        {
           "title": "FANTASIA",
           "showtimes": [
             "2026-12-31T11:00:00-05:00"
@@ -256,6 +241,13 @@
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31762"
         },
         {
+          "title": "PARASITE",
+          "showtimes": [
+            "2026-12-31T13:45:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31722"
+        },
+        {
           "title": "FROM RUSSIA WITH LOVE",
           "showtimes": [
             "2026-12-31T16:30:00-05:00"
@@ -268,13 +260,6 @@
             "2026-12-31T18:50:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31726"
-        },
-        {
-          "title": "MILLENNIUM MAMBO",
-          "showtimes": [
-            "2026-12-31T21:40:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31729"
         }
       ]
     },
@@ -306,7 +291,6 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2026-12-30T14:30:00-05:00",
             "2026-12-30T19:00:00-05:00",
             "2026-12-31T14:15:00-05:00",
             "2026-12-31T18:45:00-05:00"
@@ -316,7 +300,6 @@
         {
           "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "showtimes": [
-            "2026-12-30T14:45:00-05:00",
             "2026-12-30T16:45:00-05:00",
             "2026-12-30T19:15:00-05:00",
             "2026-12-31T12:30:00-05:00",
@@ -344,13 +327,6 @@
       "url": "https://www.paristheaternyc.com",
       "status": "ok",
       "films": [
-        {
-          "title": "L.A. Confidential",
-          "showtimes": [
-            "2026-12-30T18:30:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3294/seats"
-        },
         {
           "title": "La Bola Negra",
           "showtimes": [
