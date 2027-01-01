@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T08:33:59-05:00",
+  "lastUpdated": "2027-01-01T13:39:14-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -277,20 +277,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "IL POSTO",
-          "showtimes": [
-            "2027-01-01T11:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31730"
-        },
-        {
-          "title": "THE TREE OF LIFE",
-          "showtimes": [
-            "2027-01-01T13:00:00-05:00"
-          ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31732"
-        },
-        {
           "title": "TABU: A STORY OF THE SOUTH SEAS",
           "showtimes": [
             "2027-01-01T15:45:00-05:00"
@@ -311,6 +297,13 @@
             "2027-01-02T18:15:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31736"
+        },
+        {
+          "title": "THIEF",
+          "showtimes": [
+            "2027-01-01T22:00:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31740"
         },
         {
           "title": "THE LAND BEFORE TIME",
@@ -346,6 +339,13 @@
             "2027-01-02T18:00:00-05:00"
           ],
           "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31743"
+        },
+        {
+          "title": "PHANTOM THREAD [35MM]",
+          "showtimes": [
+            "2027-01-02T20:10:00-05:00"
+          ],
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31744"
         },
         {
           "title": "DIE HARD WITH A VENGEANCE",
@@ -439,14 +439,6 @@
       "status": "ok",
       "films": [
         {
-          "title": "The Further Mis-Adventures of Cliff Booth",
-          "showtimes": [
-            "2027-01-01T10:30:00-05:00",
-            "2027-01-01T21:45:00-05:00"
-          ],
-          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3425/seats"
-        },
-        {
           "title": "Possible Love",
           "showtimes": [
             "2027-01-01T14:00:00-05:00"
@@ -461,6 +453,13 @@
             "2027-01-02T21:55:00-05:00"
           ],
           "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3427/seats"
+        },
+        {
+          "title": "The Further Mis-Adventures of Cliff Booth",
+          "showtimes": [
+            "2027-01-01T21:45:00-05:00"
+          ],
+          "ticketUrl": "https://tickets.paristheaternyc.com/order/showtimes/2001-3428/seats"
         },
         {
           "title": "The Big Lebowski",
