@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T19:28:16-05:00",
+  "lastUpdated": "2027-01-01T22:02:44-05:00",
   "theaters": [
     {
       "name": "Anthology Film Archives",
@@ -277,11 +277,11 @@
       "status": "ok",
       "films": [
         {
-          "title": "THE LAND BEFORE TIME",
+          "title": "EYES WIDE SHUT",
           "showtimes": [
-            "2027-01-02T11:00:00-05:00"
+            "2027-01-01T22:10:00-05:00"
           ],
-          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31751"
+          "ticketUrl": "https://t.metrograph.com/Ticketing/visSelectTickets.aspx?cinemacode=9999&txtSessionId=31739"
         },
         {
           "title": "THE GODFATHER PART II",
@@ -349,7 +349,6 @@
         {
           "title": "FJORD",
           "showtimes": [
-            "2027-01-01T15:10:00-05:00",
             "2027-01-01T20:45:00-05:00",
             "2027-01-02T12:20:00-05:00",
             "2027-01-02T15:10:00-05:00",
@@ -360,8 +359,6 @@
         {
           "title": "MINOTAUR",
           "showtimes": [
-            "2027-01-01T15:20:00-05:00",
-            "2027-01-01T18:00:00-05:00",
             "2027-01-01T20:40:00-05:00",
             "2027-01-02T12:30:00-05:00",
             "2027-01-02T15:20:00-05:00",
@@ -373,8 +370,6 @@
         {
           "title": "THE ONLY LIVING PICKPOCKET IN NEW YORK",
           "showtimes": [
-            "2027-01-01T16:40:00-05:00",
-            "2027-01-01T18:40:00-05:00",
             "2027-01-01T21:30:00-05:00",
             "2027-01-02T12:40:00-05:00",
             "2027-01-02T14:40:00-05:00",
@@ -387,8 +382,6 @@
         {
           "title": "YOU CAN SEE EVERYTHING",
           "showtimes": [
-            "2027-01-01T16:30:00-05:00",
-            "2027-01-01T18:10:00-05:00",
             "2027-01-01T20:00:00-05:00",
             "2027-01-02T13:00:00-05:00",
             "2027-01-02T16:30:00-05:00",
